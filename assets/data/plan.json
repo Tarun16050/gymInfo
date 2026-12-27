@@ -1,0 +1,4507 @@
+{
+ "exercises": [
+  {
+   "id": "chest_press_machine",
+   "name": {
+    "en": "Chest Press Machine",
+    "hi": "चेस्ट प्रेस मशीन"
+   },
+   "group": "chest",
+   "muscle": {
+    "en": "Chest, triceps",
+    "hi": "छाती, ट्राइसेप्स"
+   },
+   "map": "chest_triceps",
+   "sets": 3,
+   "reps": {
+    "en": "10-12",
+    "hi": "10-12"
+   },
+   "restSec": 60,
+   "steps": {
+    "en": [
+     "Press your back against the pad",
+     "Push the handles forward",
+     "Bring them back slowly"
+    ],
+    "hi": [
+     "पीठ पैड से लगाएँ",
+     "हैंडल आगे धकेलें",
+     "धीरे-धीरे वापस लाएँ"
+    ]
+   },
+   "breathing": {
+    "en": "Breathe out as you push",
+    "hi": "धकेलते समय साँस छोड़ें"
+   },
+   "mistake": {
+    "en": "Lifting your shoulders",
+    "hi": "कंधे ऊपर उठाना"
+   }
+  },
+  {
+   "id": "incline_dumbbell_press",
+   "name": {
+    "en": "Incline Dumbbell Press",
+    "hi": "इनक्लाइन डंबल प्रेस"
+   },
+   "group": "chest",
+   "muscle": {
+    "en": "Upper chest, shoulders",
+    "hi": "ऊपरी छाती, कंधे"
+   },
+   "map": "chest_delts",
+   "sets": 3,
+   "reps": {
+    "en": "10",
+    "hi": "10"
+   },
+   "restSec": 60,
+   "steps": {
+    "en": [
+     "Lie back on the sloped bench",
+     "Push the dumbbells straight up",
+     "Lower them slowly to your chest"
+    ],
+    "hi": [
+     "तिरछी बेंच पर लेटें",
+     "डंबल सीधे ऊपर धकेलें",
+     "धीरे-धीरे छाती तक लाएँ"
+    ]
+   },
+   "breathing": {
+    "en": "Breathe out as you push",
+    "hi": "धकेलते समय साँस छोड़ें"
+   },
+   "mistake": {
+    "en": "Dropping the weights fast",
+    "hi": "झटके से नीचे लाना"
+   }
+  },
+  {
+   "id": "pec_deck_fly",
+   "name": {
+    "en": "Pec Deck Fly",
+    "hi": "पेक डेक फ्लाई"
+   },
+   "group": "chest",
+   "muscle": {
+    "en": "Chest",
+    "hi": "छाती"
+   },
+   "map": "chest",
+   "sets": 3,
+   "reps": {
+    "en": "12",
+    "hi": "12"
+   },
+   "restSec": 60,
+   "steps": {
+    "en": [
+     "Sit tall with your back on the pad",
+     "Bring both arms together in front",
+     "Open slowly until you feel a stretch"
+    ],
+    "hi": [
+     "पीठ पैड से लगाकर सीधे बैठें",
+     "दोनों हाथ सामने मिलाएँ",
+     "खिंचाव महसूस होने तक धीरे खोलें"
+    ]
+   },
+   "breathing": {
+    "en": "Breathe out as your arms close",
+    "hi": "हाथ मिलाते समय साँस छोड़ें"
+   },
+   "mistake": {
+    "en": "Too much weight, or back leaving the pad",
+    "hi": "ज़्यादा वज़न लेना या पीठ पैड से हटना"
+   }
+  },
+  {
+   "id": "knee_push_up",
+   "name": {
+    "en": "Knee Push-up",
+    "hi": "नी पुश-अप"
+   },
+   "group": "chest",
+   "muscle": {
+    "en": "Chest, triceps",
+    "hi": "छाती, ट्राइसेप्स"
+   },
+   "map": "chest_triceps",
+   "sets": 3,
+   "reps": {
+    "en": "8-10",
+    "hi": "8-10"
+   },
+   "restSec": 60,
+   "steps": {
+    "en": [
+     "Knees down, hands under shoulders",
+     "Keep a straight line from head to knees",
+     "Lower your chest, then push up"
+    ],
+    "hi": [
+     "घुटने नीचे, हाथ कंधों के नीचे",
+     "सिर से घुटनों तक सीधी लाइन रखें",
+     "छाती नीचे लाएँ, फिर ऊपर उठें"
+    ]
+   },
+   "breathing": {
+    "en": "Breathe out as you push",
+    "hi": "धकेलते समय साँस छोड़ें"
+   },
+   "mistake": {
+    "en": "Letting your waist sag",
+    "hi": "कमर लटकाना"
+   }
+  },
+  {
+   "id": "triceps_pushdown",
+   "name": {
+    "en": "Triceps Pushdown",
+    "hi": "ट्राइसेप्स पुशडाउन"
+   },
+   "group": "arms",
+   "muscle": {
+    "en": "Triceps",
+    "hi": "ट्राइसेप्स"
+   },
+   "map": "triceps",
+   "sets": 3,
+   "reps": {
+    "en": "12",
+    "hi": "12"
+   },
+   "restSec": 60,
+   "steps": {
+    "en": [
+     "Keep your elbows by your sides",
+     "Press the bar down",
+     "Let it rise slowly"
+    ],
+    "hi": [
+     "कोहनी शरीर से चिपकाएँ",
+     "बार को नीचे दबाएँ",
+     "धीरे-धीरे ऊपर आने दें"
+    ]
+   },
+   "breathing": {
+    "en": "Breathe out as you press down",
+    "hi": "नीचे दबाते समय साँस छोड़ें"
+   },
+   "mistake": {
+    "en": "Swinging your elbows",
+    "hi": "कोहनी आगे-पीछे हिलाना"
+   }
+  },
+  {
+   "id": "lat_pulldown",
+   "name": {
+    "en": "Lat Pulldown",
+    "hi": "लैट पुलडाउन"
+   },
+   "group": "back",
+   "muscle": {
+    "en": "Back, biceps",
+    "hi": "पीठ, बाइसेप्स"
+   },
+   "map": "back_biceps",
+   "sets": 3,
+   "reps": {
+    "en": "10-12",
+    "hi": "10-12"
+   },
+   "restSec": 60,
+   "steps": {
+    "en": [
+     "Hold the bar wider than your shoulders",
+     "Pull it to your upper chest",
+     "Let it rise slowly"
+    ],
+    "hi": [
+     "बार कंधों से चौड़ा पकड़ें",
+     "ऊपरी छाती तक खींचें",
+     "धीरे-धीरे ऊपर जाने दें"
+    ]
+   },
+   "breathing": {
+    "en": "Breathe out as you pull",
+    "hi": "खींचते समय साँस छोड़ें"
+   },
+   "mistake": {
+    "en": "Pulling the bar behind your neck",
+    "hi": "बार गर्दन के पीछे लाना"
+   }
+  },
+  {
+   "id": "seated_cable_row",
+   "name": {
+    "en": "Seated Cable Row",
+    "hi": "सीटेड केबल रो"
+   },
+   "group": "back",
+   "muscle": {
+    "en": "Back, biceps",
+    "hi": "पीठ, बाइसेप्स"
+   },
+   "map": "back_biceps",
+   "sets": 3,
+   "reps": {
+    "en": "10-12",
+    "hi": "10-12"
+   },
+   "restSec": 60,
+   "steps": {
+    "en": [
+     "Sit tall with knees slightly bent",
+     "Pull the handle to your stomach",
+     "Straighten your arms slowly"
+    ],
+    "hi": [
+     "सीधे बैठें, घुटने थोड़े मुड़े हों",
+     "हैंडल पेट तक खींचें",
+     "धीरे-धीरे हाथ सीधे करें"
+    ]
+   },
+   "breathing": {
+    "en": "Breathe out as you pull",
+    "hi": "खींचते समय साँस छोड़ें"
+   },
+   "mistake": {
+    "en": "Rocking back and forth",
+    "hi": "आगे-पीछे झूलना"
+   }
+  },
+  {
+   "id": "one_arm_row",
+   "name": {
+    "en": "One-arm Dumbbell Row",
+    "hi": "वन-आर्म डंबल रो"
+   },
+   "group": "back",
+   "muscle": {
+    "en": "Back, biceps",
+    "hi": "पीठ, बाइसेप्स"
+   },
+   "map": "back_biceps",
+   "sets": 3,
+   "reps": {
+    "en": "10 each side",
+    "hi": "हर तरफ़ 10"
+   },
+   "restSec": 60,
+   "steps": {
+    "en": [
+     "Rest one hand on the bench, back flat",
+     "Pull the dumbbell to your waist",
+     "Lower it slowly"
+    ],
+    "hi": [
+     "एक हाथ बेंच पर, पीठ सीधी",
+     "डंबल कमर तक उठाएँ",
+     "धीरे-धीरे नीचे लाएँ"
+    ]
+   },
+   "breathing": {
+    "en": "Breathe out as you pull",
+    "hi": "खींचते समय साँस छोड़ें"
+   },
+   "mistake": {
+    "en": "Rounding your back",
+    "hi": "पीठ गोल करना"
+   }
+  },
+  {
+   "id": "dumbbell_curl",
+   "name": {
+    "en": "Dumbbell Curl",
+    "hi": "डंबल कर्ल"
+   },
+   "group": "arms",
+   "muscle": {
+    "en": "Biceps",
+    "hi": "बाइसेप्स"
+   },
+   "map": "biceps",
+   "sets": 3,
+   "reps": {
+    "en": "12",
+    "hi": "12"
+   },
+   "restSec": 60,
+   "steps": {
+    "en": [
+     "Stand tall, palms facing up",
+     "Bend your elbows to lift",
+     "Lower slowly"
+    ],
+    "hi": [
+     "सीधे खड़े हों, हथेली ऊपर",
+     "कोहनी मोड़कर उठाएँ",
+     "धीरे-धीरे नीचे लाएँ"
+    ]
+   },
+   "breathing": {
+    "en": "Breathe out as you lift",
+    "hi": "उठाते समय साँस छोड़ें"
+   },
+   "mistake": {
+    "en": "Jerking with your body",
+    "hi": "शरीर से झटका देना"
+   }
+  },
+  {
+   "id": "hammer_curl",
+   "name": {
+    "en": "Hammer Curl",
+    "hi": "हैमर कर्ल"
+   },
+   "group": "arms",
+   "muscle": {
+    "en": "Biceps, forearms",
+    "hi": "बाइसेप्स, कलाई"
+   },
+   "map": "biceps",
+   "sets": 3,
+   "reps": {
+    "en": "12",
+    "hi": "12"
+   },
+   "restSec": 60,
+   "steps": {
+    "en": [
+     "Stand tall, palms facing each other",
+     "Bend your elbows to lift",
+     "Lower slowly"
+    ],
+    "hi": [
+     "सीधे खड़े हों, हथेली अंदर की ओर",
+     "कोहनी मोड़कर उठाएँ",
+     "धीरे-धीरे नीचे लाएँ"
+    ]
+   },
+   "breathing": {
+    "en": "Breathe out as you lift",
+    "hi": "उठाते समय साँस छोड़ें"
+   },
+   "mistake": {
+    "en": "Moving your elbows forward",
+    "hi": "कोहनी आगे ले जाना"
+   }
+  },
+  {
+   "id": "leg_press",
+   "name": {
+    "en": "Leg Press",
+    "hi": "लेग प्रेस"
+   },
+   "group": "legs",
+   "muscle": {
+    "en": "Thighs, glutes",
+    "hi": "जाँघ, कूल्हे"
+   },
+   "map": "glutes_quads",
+   "sets": 3,
+   "reps": {
+    "en": "12",
+    "hi": "12"
+   },
+   "restSec": 90,
+   "steps": {
+    "en": [
+     "Place your feet shoulder-width on the plate",
+     "Push the plate away",
+     "Bend your knees slowly to return"
+    ],
+    "hi": [
+     "पैर प्लेट पर कंधों जितनी दूरी पर रखें",
+     "प्लेट को पैर से धकेलें",
+     "घुटने मोड़कर धीरे वापस लाएँ"
+    ]
+   },
+   "breathing": {
+    "en": "Breathe out as you push",
+    "hi": "धकेलते समय साँस छोड़ें"
+   },
+   "mistake": {
+    "en": "Locking your knees fully",
+    "hi": "घुटने पूरे लॉक करना"
+   }
+  },
+  {
+   "id": "goblet_squat",
+   "name": {
+    "en": "Goblet Squat",
+    "hi": "गॉब्लेट स्क्वाट"
+   },
+   "group": "legs",
+   "muscle": {
+    "en": "Thighs, glutes",
+    "hi": "जाँघ, कूल्हे"
+   },
+   "map": "glutes_quads",
+   "sets": 3,
+   "reps": {
+    "en": "10",
+    "hi": "10"
+   },
+   "restSec": 90,
+   "steps": {
+    "en": [
+     "Hold the dumbbell at your chest",
+     "Sit down as if onto a chair",
+     "Push through your heels to stand"
+    ],
+    "hi": [
+     "डंबल छाती के पास पकड़ें",
+     "कुर्सी पर बैठने जैसा नीचे जाएँ",
+     "एड़ी से ज़ोर लगाकर उठें"
+    ]
+   },
+   "breathing": {
+    "en": "Breathe out as you stand",
+    "hi": "उठते समय साँस छोड़ें"
+   },
+   "mistake": {
+    "en": "Knees falling inward or heels lifting",
+    "hi": "घुटने अंदर गिरना या एड़ी उठना"
+   }
+  },
+  {
+   "id": "leg_extension",
+   "name": {
+    "en": "Leg Extension",
+    "hi": "लेग एक्सटेंशन"
+   },
+   "group": "legs",
+   "muscle": {
+    "en": "Front of thighs",
+    "hi": "जाँघ का आगे का भाग"
+   },
+   "map": "quads",
+   "sets": 3,
+   "reps": {
+    "en": "12",
+    "hi": "12"
+   },
+   "restSec": 60,
+   "steps": {
+    "en": [
+     "Sit with the pad on your shins",
+     "Straighten your legs",
+     "Lower them slowly"
+    ],
+    "hi": [
+     "पैड पिंडली पर रखकर बैठें",
+     "पैर सामने सीधे करें",
+     "धीरे-धीरे नीचे लाएँ"
+    ]
+   },
+   "breathing": {
+    "en": "Breathe out as you lift",
+    "hi": "उठाते समय साँस छोड़ें"
+   },
+   "mistake": {
+    "en": "Lifting with a jerk",
+    "hi": "झटके से उठाना"
+   }
+  },
+  {
+   "id": "lying_leg_curl",
+   "name": {
+    "en": "Lying Leg Curl",
+    "hi": "लाइंग लेग कर्ल"
+   },
+   "group": "legs",
+   "muscle": {
+    "en": "Back of thighs",
+    "hi": "जाँघ का पिछला भाग"
+   },
+   "map": "hams",
+   "sets": 3,
+   "reps": {
+    "en": "12",
+    "hi": "12"
+   },
+   "restSec": 60,
+   "steps": {
+    "en": [
+     "Lie face down, pad above your heels",
+     "Bring your heels toward your hips",
+     "Lower them slowly"
+    ],
+    "hi": [
+     "उल्टा लेटें, पैड एड़ी के ऊपर",
+     "एड़ी को कूल्हे की ओर लाएँ",
+     "धीरे-धीरे नीचे लाएँ"
+    ]
+   },
+   "breathing": {
+    "en": "Breathe out as you bend your knees",
+    "hi": "घुटने मोड़ते समय साँस छोड़ें"
+   },
+   "mistake": {
+    "en": "Lifting your hips off the bench",
+    "hi": "कूल्हे बेंच से उठाना"
+   }
+  },
+  {
+   "id": "standing_calf_raise",
+   "name": {
+    "en": "Standing Calf Raise",
+    "hi": "स्टैंडिंग काफ़ रेज़"
+   },
+   "group": "legs",
+   "muscle": {
+    "en": "Calves",
+    "hi": "पिंडली"
+   },
+   "map": "calves",
+   "sets": 3,
+   "reps": {
+    "en": "15",
+    "hi": "15"
+   },
+   "restSec": 60,
+   "steps": {
+    "en": [
+     "Stand with your toes on the step",
+     "Rise onto your toes and hold 1 second",
+     "Lower your heels slowly"
+    ],
+    "hi": [
+     "पंजे स्टेप पर रखकर खड़े हों",
+     "पंजों पर उठें, 1 सेकंड रुकें",
+     "एड़ी धीरे-धीरे नीचे लाएँ"
+    ]
+   },
+   "breathing": {
+    "en": "Breathe out as you rise",
+    "hi": "ऊपर उठते समय साँस छोड़ें"
+   },
+   "mistake": {
+    "en": "Going too fast",
+    "hi": "बहुत तेज़ करना"
+   }
+  },
+  {
+   "id": "shoulder_press",
+   "name": {
+    "en": "Seated Shoulder Press",
+    "hi": "सीटेड शोल्डर प्रेस"
+   },
+   "group": "shoulders",
+   "muscle": {
+    "en": "Shoulders, triceps",
+    "hi": "कंधे, ट्राइसेप्स"
+   },
+   "map": "delts_triceps",
+   "sets": 3,
+   "reps": {
+    "en": "10",
+    "hi": "10"
+   },
+   "restSec": 60,
+   "steps": {
+    "en": [
+     "Start with dumbbells by your ears",
+     "Push them up",
+     "Lower slowly to your ears"
+    ],
+    "hi": [
+     "डंबल कानों के पास रखें",
+     "ऊपर की ओर धकेलें",
+     "धीरे-धीरे कानों तक लाएँ"
+    ]
+   },
+   "breathing": {
+    "en": "Breathe out as you push",
+    "hi": "धकेलते समय साँस छोड़ें"
+   },
+   "mistake": {
+    "en": "Arching your lower back",
+    "hi": "कमर पीछे मोड़ना"
+   }
+  },
+  {
+   "id": "lateral_raise",
+   "name": {
+    "en": "Lateral Raise",
+    "hi": "लेटरल रेज़"
+   },
+   "group": "shoulders",
+   "muscle": {
+    "en": "Shoulders",
+    "hi": "कंधे"
+   },
+   "map": "delts",
+   "sets": 3,
+   "reps": {
+    "en": "12",
+    "hi": "12"
+   },
+   "restSec": 60,
+   "steps": {
+    "en": [
+     "Stand with dumbbells at your sides",
+     "Raise your arms to shoulder height",
+     "Lower slowly"
+    ],
+    "hi": [
+     "डंबल बगल में लेकर खड़े हों",
+     "हाथ कंधे की ऊँचाई तक उठाएँ",
+     "धीरे-धीरे नीचे लाएँ"
+    ]
+   },
+   "breathing": {
+    "en": "Breathe out as you lift",
+    "hi": "उठाते समय साँस छोड़ें"
+   },
+   "mistake": {
+    "en": "Going above shoulder height",
+    "hi": "कंधे से ऊपर ले जाना"
+   }
+  },
+  {
+   "id": "face_pull",
+   "name": {
+    "en": "Face Pull",
+    "hi": "फ़ेस पुल"
+   },
+   "group": "shoulders",
+   "muscle": {
+    "en": "Rear shoulders, upper back",
+    "hi": "कंधे का पिछला भाग, ऊपरी पीठ"
+   },
+   "map": "back_delts",
+   "sets": 3,
+   "reps": {
+    "en": "12",
+    "hi": "12"
+   },
+   "restSec": 60,
+   "steps": {
+    "en": [
+     "Hold the rope with both hands",
+     "Pull it toward your face, elbows out",
+     "Straighten your arms slowly"
+    ],
+    "hi": [
+     "रस्सी दोनों हाथों से पकड़ें",
+     "चेहरे की ओर खींचें, कोहनी बाहर",
+     "धीरे-धीरे हाथ सीधे करें"
+    ]
+   },
+   "breathing": {
+    "en": "Breathe out as you pull",
+    "hi": "खींचते समय साँस छोड़ें"
+   },
+   "mistake": {
+    "en": "Leaning back",
+    "hi": "पीछे झुकना"
+   }
+  },
+  {
+   "id": "plank",
+   "name": {
+    "en": "Plank",
+    "hi": "प्लैंक"
+   },
+   "group": "core",
+   "muscle": {
+    "en": "Abs, shoulders",
+    "hi": "पेट, कंधे"
+   },
+   "map": "abs_delts",
+   "sets": 3,
+   "reps": {
+    "en": "20-30 sec",
+    "hi": "20-30 सेकंड"
+   },
+   "restSec": 60,
+   "steps": {
+    "en": [
+     "Rest on your forearms and toes",
+     "Keep your body in a straight line",
+     "Tighten your stomach and hold"
+    ],
+    "hi": [
+     "कोहनी और पंजों पर टिकें",
+     "शरीर को सीधी लाइन में रखें",
+     "पेट कसकर रुकें"
+    ]
+   },
+   "breathing": {
+    "en": "Keep breathing normally",
+    "hi": "सामान्य साँस लेते रहें"
+   },
+   "mistake": {
+    "en": "Hips too high or too low",
+    "hi": "कूल्हे ऊपर या नीचे करना"
+   },
+   "seconds": 30
+  },
+  {
+   "id": "dead_bug",
+   "name": {
+    "en": "Dead Bug",
+    "hi": "डेड बग"
+   },
+   "group": "core",
+   "muscle": {
+    "en": "Abs",
+    "hi": "पेट"
+   },
+   "map": "abs",
+   "sets": 3,
+   "reps": {
+    "en": "8 each side",
+    "hi": "हर तरफ़ 8"
+   },
+   "restSec": 60,
+   "steps": {
+    "en": [
+     "Lie down, arms and knees up",
+     "Lower one arm and the opposite leg",
+     "Come back and switch sides"
+    ],
+    "hi": [
+     "लेटें, हाथ और घुटने ऊपर",
+     "एक हाथ और उल्टा पैर नीचे ले जाएँ",
+     "वापस आएँ और दूसरी तरफ़ करें"
+    ]
+   },
+   "breathing": {
+    "en": "Breathe out as you lower",
+    "hi": "नीचे ले जाते समय साँस छोड़ें"
+   },
+   "mistake": {
+    "en": "Lower back leaving the floor",
+    "hi": "कमर ज़मीन से उठना"
+   }
+  },
+  {
+   "id": "romanian_deadlift",
+   "name": {
+    "en": "Romanian Deadlift",
+    "hi": "रोमानियन डेडलिफ्ट"
+   },
+   "group": "legs",
+   "muscle": {
+    "en": "Back of thighs, glutes",
+    "hi": "जाँघ का पिछला भाग, कूल्हे"
+   },
+   "map": "glutes_hams",
+   "sets": 3,
+   "reps": {
+    "en": "10",
+    "hi": "10"
+   },
+   "restSec": 90,
+   "steps": {
+    "en": [
+     "Hold the dumbbells near your legs",
+     "Push your hips back, back straight",
+     "Stand up by squeezing your glutes"
+    ],
+    "hi": [
+     "डंबल पैरों के पास रखें",
+     "कूल्हे पीछे, पीठ सीधी",
+     "कूल्हे कसते हुए सीधे हों"
+    ]
+   },
+   "breathing": {
+    "en": "Breathe out as you stand",
+    "hi": "उठते समय साँस छोड़ें"
+   },
+   "mistake": {
+    "en": "Rounding your back",
+    "hi": "पीठ गोल करना"
+   }
+  },
+  {
+   "id": "glute_bridge",
+   "name": {
+    "en": "Glute Bridge",
+    "hi": "ग्लूट ब्रिज"
+   },
+   "group": "legs",
+   "muscle": {
+    "en": "Glutes, back of thighs",
+    "hi": "कूल्हे, जाँघ का पिछला भाग"
+   },
+   "map": "glutes_hams",
+   "sets": 3,
+   "reps": {
+    "en": "12",
+    "hi": "12"
+   },
+   "restSec": 60,
+   "steps": {
+    "en": [
+     "Lie on your back, feet flat",
+     "Lift your hips up",
+     "Lower them slowly"
+    ],
+    "hi": [
+     "पीठ के बल लेटें, पैर ज़मीन पर",
+     "कूल्हे ऊपर उठाएँ",
+     "धीरे-धीरे नीचे लाएँ"
+    ]
+   },
+   "breathing": {
+    "en": "Breathe out as you lift",
+    "hi": "उठाते समय साँस छोड़ें"
+   },
+   "mistake": {
+    "en": "Arching your back too much",
+    "hi": "कमर ज़्यादा मोड़ना"
+   }
+  },
+  {
+   "id": "treadmill_walk",
+   "name": {
+    "en": "Treadmill Walk",
+    "hi": "ट्रेडमिल वॉक"
+   },
+   "group": "cardio",
+   "muscle": {
+    "en": "Heart, legs",
+    "hi": "दिल, पैर"
+   },
+   "map": "calves_glutes_quads",
+   "sets": 1,
+   "reps": {
+    "en": "15 min",
+    "hi": "15 मिनट"
+   },
+   "restSec": 60,
+   "steps": {
+    "en": [
+     "Clip on the safety key and start slow",
+     "Walk briskly, able to talk",
+     "Slow down before you stop"
+    ],
+    "hi": [
+     "सेफ़्टी क्लिप लगाएँ, धीरे शुरू करें",
+     "तेज़ चलें, इतना कि बात कर सकें",
+     "रुकने से पहले स्पीड कम करें"
+    ]
+   },
+   "breathing": {
+    "en": "Keep breathing normally",
+    "hi": "सामान्य साँस लेते रहें"
+   },
+   "mistake": {
+    "en": "Hanging on to the handles",
+    "hi": "हैंडल पकड़कर लटकना"
+   },
+   "seconds": 900
+  },
+  {
+   "id": "stationary_cycle",
+   "name": {
+    "en": "Stationary Cycle",
+    "hi": "स्टेशनरी साइकिल"
+   },
+   "group": "cardio",
+   "muscle": {
+    "en": "Heart, legs",
+    "hi": "दिल, पैर"
+   },
+   "map": "calves_hams_quads",
+   "sets": 1,
+   "reps": {
+    "en": "10 min",
+    "hi": "10 मिनट"
+   },
+   "restSec": 60,
+   "steps": {
+    "en": [
+     "Set the seat at hip height",
+     "Pedal at a steady speed",
+     "Slow down for the last minute"
+    ],
+    "hi": [
+     "सीट कूल्हे की ऊँचाई पर रखें",
+     "एक जैसी स्पीड से चलाएँ",
+     "आखिरी मिनट में धीमे हों"
+    ]
+   },
+   "breathing": {
+    "en": "Keep breathing normally",
+    "hi": "सामान्य साँस लेते रहें"
+   },
+   "mistake": {
+    "en": "Seat set too low",
+    "hi": "सीट बहुत नीचे रखना"
+   },
+   "seconds": 600
+  },
+  {
+   "id": "bird_dog",
+   "name": {
+    "en": "Bird Dog",
+    "hi": "बर्ड डॉग"
+   },
+   "group": "core",
+   "muscle": {
+    "en": "Lower back, glutes, abs",
+    "hi": "कमर, कूल्हे, पेट"
+   },
+   "map": "abs_back_glutes",
+   "sets": 2,
+   "reps": {
+    "en": "8 each side",
+    "hi": "हर तरफ़ 8"
+   },
+   "restSec": 45,
+   "steps": {
+    "en": [
+     "Start on your hands and knees",
+     "Stretch one arm and the opposite leg, hold 2 seconds",
+     "Come back and switch sides"
+    ],
+    "hi": [
+     "हाथों और घुटनों पर आएँ",
+     "एक हाथ और उल्टा पैर सीधा करें, 2 सेकंड रुकें",
+     "वापस आएँ और दूसरी तरफ़ करें"
+    ]
+   },
+   "breathing": {
+    "en": "Breathe out as you stretch",
+    "hi": "हाथ-पैर फैलाते समय साँस छोड़ें"
+   },
+   "mistake": {
+    "en": "Twisting your waist",
+    "hi": "कमर घुमाना"
+   }
+  },
+  {
+   "id": "cat_cow",
+   "name": {
+    "en": "Cat-Cow Stretch",
+    "hi": "कैट-काउ स्ट्रेच"
+   },
+   "group": "stretch",
+   "muscle": {
+    "en": "Back, stomach",
+    "hi": "पीठ, पेट"
+   },
+   "map": "abs_back",
+   "sets": 1,
+   "reps": {
+    "en": "10 times",
+    "hi": "10 बार"
+   },
+   "restSec": 30,
+   "steps": {
+    "en": [
+     "Start on your hands and knees",
+     "Round your back up, head down",
+     "Dip your back down, head up"
+    ],
+    "hi": [
+     "हाथों और घुटनों पर आएँ",
+     "पीठ ऊपर गोल करें, सिर नीचे",
+     "पीठ नीचे करें, सिर ऊपर"
+    ]
+   },
+   "breathing": {
+    "en": "Breathe out as you round up",
+    "hi": "पीठ ऊपर करते समय साँस छोड़ें"
+   },
+   "mistake": {
+    "en": "Holding your breath",
+    "hi": "साँस रोकना"
+   }
+  },
+  {
+   "id": "quad_stretch",
+   "name": {
+    "en": "Quad Stretch",
+    "hi": "क्वाड स्ट्रेच"
+   },
+   "group": "stretch",
+   "muscle": {
+    "en": "Front of thighs",
+    "hi": "जाँघ का आगे का भाग"
+   },
+   "map": "quads",
+   "sets": 1,
+   "reps": {
+    "en": "30 sec each leg",
+    "hi": "हर पैर 30 सेकंड"
+   },
+   "restSec": 30,
+   "steps": {
+    "en": [
+     "Hold a wall for balance",
+     "Bring one heel toward your hips",
+     "Hold, then switch legs"
+    ],
+    "hi": [
+     "सहारे के लिए दीवार पकड़ें",
+     "एक एड़ी कूल्हे की ओर लाएँ",
+     "रुकें, फिर पैर बदलें"
+    ]
+   },
+   "breathing": {
+    "en": "Keep breathing normally",
+    "hi": "सामान्य साँस लेते रहें"
+   },
+   "mistake": {
+    "en": "Knee pointing out to the side",
+    "hi": "घुटना बाहर निकालना"
+   },
+   "seconds": 60
+  },
+  {
+   "id": "leg_raise",
+   "name": {
+    "en": "Leg Raise",
+    "hi": "लेग रेज़"
+   },
+   "group": "core",
+   "muscle": {
+    "en": "Abs",
+    "hi": "पेट"
+   },
+   "map": "abs",
+   "sets": 3,
+   "reps": {
+    "en": "10-12",
+    "hi": "10-12"
+   },
+   "restSec": 60,
+   "steps": {
+    "en": [
+     "Lie down, hands by your sides",
+     "Lift both legs up, nearly straight",
+     "Lower without arching your back"
+    ],
+    "hi": [
+     "लेटें, हाथ बगल में रखें",
+     "दोनों पैर लगभग सीधे ऊपर उठाएँ",
+     "कमर उठाए बिना नीचे लाएँ"
+    ]
+   },
+   "breathing": {
+    "en": "Breathe out as you lift",
+    "hi": "उठाते समय साँस छोड़ें"
+   },
+   "mistake": {
+    "en": "Lower back leaving the floor",
+    "hi": "कमर ज़मीन से उठना"
+   }
+  },
+  {
+   "id": "reverse_crunch",
+   "name": {
+    "en": "Reverse Crunch",
+    "hi": "रिवर्स क्रंच"
+   },
+   "group": "core",
+   "muscle": {
+    "en": "Abs",
+    "hi": "पेट"
+   },
+   "map": "abs",
+   "sets": 3,
+   "reps": {
+    "en": "10-12",
+    "hi": "10-12"
+   },
+   "restSec": 60,
+   "steps": {
+    "en": [
+     "Lie down with your knees bent",
+     "Pull your knees toward your chest",
+     "Lower slowly"
+    ],
+    "hi": [
+     "घुटने मोड़कर लेटें",
+     "घुटने छाती की ओर लाएँ",
+     "धीरे-धीरे वापस जाएँ"
+    ]
+   },
+   "breathing": {
+    "en": "Breathe out as you lift",
+    "hi": "उठाते समय साँस छोड़ें"
+   },
+   "mistake": {
+    "en": "Swinging your legs",
+    "hi": "पैर झटके से हिलाना"
+   }
+  },
+  {
+   "id": "bench_press",
+   "name": {
+    "en": "Barbell Bench Press",
+    "hi": "बारबेल बेंच प्रेस"
+   },
+   "group": "chest",
+   "muscle": {
+    "en": "Chest, triceps",
+    "hi": "छाती, ट्राइसेप्स"
+   },
+   "map": "chest_triceps",
+   "sets": 3,
+   "reps": {
+    "en": "8-10",
+    "hi": "8-10"
+   },
+   "restSec": 90,
+   "steps": {
+    "en": [
+     "Lie flat with both feet on the floor",
+     "Lower the bar slowly to your mid chest",
+     "Push it straight up"
+    ],
+    "hi": [
+     "सीधे लेटें, दोनों पैर ज़मीन पर रखें",
+     "बार को धीरे-धीरे छाती के बीच तक लाएँ",
+     "सीधा ऊपर धकेलें"
+    ]
+   },
+   "breathing": {
+    "en": "Breathe out as you push",
+    "hi": "धकेलते समय साँस छोड़ें"
+   },
+   "mistake": {
+    "en": "Lifting alone with no one to help",
+    "hi": "अकेले भारी वज़न उठाना"
+   }
+  },
+  {
+   "id": "dumbbell_bench_press",
+   "name": {
+    "en": "Dumbbell Bench Press",
+    "hi": "डंबल बेंच प्रेस"
+   },
+   "group": "chest",
+   "muscle": {
+    "en": "Chest, triceps",
+    "hi": "छाती, ट्राइसेप्स"
+   },
+   "map": "chest_triceps",
+   "sets": 3,
+   "reps": {
+    "en": "10",
+    "hi": "10"
+   },
+   "restSec": 90,
+   "steps": {
+    "en": [
+     "Lie flat with a dumbbell in each hand",
+     "Push both dumbbells up over your chest",
+     "Lower them slowly beside your chest"
+    ],
+    "hi": [
+     "सीधे लेटें, हर हाथ में एक डंबल लें",
+     "दोनों डंबल छाती के ऊपर धकेलें",
+     "धीरे-धीरे छाती के पास लाएँ"
+    ]
+   },
+   "breathing": {
+    "en": "Breathe out as you push",
+    "hi": "धकेलते समय साँस छोड़ें"
+   },
+   "mistake": {
+    "en": "Bending your wrists back",
+    "hi": "कलाई पीछे मोड़ना"
+   }
+  },
+  {
+   "id": "dumbbell_fly",
+   "name": {
+    "en": "Dumbbell Fly",
+    "hi": "डंबल फ्लाई"
+   },
+   "group": "chest",
+   "muscle": {
+    "en": "Chest",
+    "hi": "छाती"
+   },
+   "map": "chest",
+   "sets": 3,
+   "reps": {
+    "en": "12",
+    "hi": "12"
+   },
+   "restSec": 60,
+   "steps": {
+    "en": [
+     "Hold the dumbbells above your chest, palms facing",
+     "Open your arms wide with elbows slightly bent",
+     "Bring them together again"
+    ],
+    "hi": [
+     "डंबल छाती के ऊपर पकड़ें, हथेलियाँ आमने-सामने",
+     "कोहनी हल्की मोड़कर हाथ चौड़े खोलें",
+     "फिर से दोनों हाथ मिलाएँ"
+    ]
+   },
+   "breathing": {
+    "en": "Breathe out as your arms close",
+    "hi": "हाथ मिलाते समय साँस छोड़ें"
+   },
+   "mistake": {
+    "en": "Using too much weight",
+    "hi": "ज़्यादा वज़न लेना"
+   }
+  },
+  {
+   "id": "incline_bench_press",
+   "name": {
+    "en": "Incline Bench Press",
+    "hi": "इनक्लाइन बेंच प्रेस"
+   },
+   "group": "chest",
+   "muscle": {
+    "en": "Upper chest, shoulders",
+    "hi": "ऊपरी छाती, कंधे"
+   },
+   "map": "chest_delts",
+   "sets": 3,
+   "reps": {
+    "en": "8-10",
+    "hi": "8-10"
+   },
+   "restSec": 90,
+   "steps": {
+    "en": [
+     "Sit back on the sloped bench",
+     "Lower the bar to your upper chest",
+     "Push it straight up"
+    ],
+    "hi": [
+     "तिरछी बेंच पर पीठ लगाकर बैठें",
+     "बार को ऊपरी छाती तक लाएँ",
+     "सीधा ऊपर धकेलें"
+    ]
+   },
+   "breathing": {
+    "en": "Breathe out as you push",
+    "hi": "धकेलते समय साँस छोड़ें"
+   },
+   "mistake": {
+    "en": "Lifting your hips off the seat",
+    "hi": "कूल्हे सीट से उठाना"
+   }
+  },
+  {
+   "id": "cable_crossover",
+   "name": {
+    "en": "Cable Crossover",
+    "hi": "केबल क्रॉसओवर"
+   },
+   "group": "chest",
+   "muscle": {
+    "en": "Chest",
+    "hi": "छाती"
+   },
+   "map": "chest",
+   "sets": 3,
+   "reps": {
+    "en": "12",
+    "hi": "12"
+   },
+   "restSec": 60,
+   "steps": {
+    "en": [
+     "Stand in the middle with a handle in each hand",
+     "Bring both hands down and together",
+     "Open your arms slowly"
+    ],
+    "hi": [
+     "बीच में खड़े हों, हर हाथ में एक हैंडल लें",
+     "दोनों हाथ नीचे लाकर मिलाएँ",
+     "धीरे-धीरे हाथ खोलें"
+    ]
+   },
+   "breathing": {
+    "en": "Breathe out as your hands meet",
+    "hi": "हाथ मिलाते समय साँस छोड़ें"
+   },
+   "mistake": {
+    "en": "Swinging your whole body",
+    "hi": "पूरे शरीर को झुलाना"
+   }
+  },
+  {
+   "id": "push_up",
+   "name": {
+    "en": "Push-up",
+    "hi": "पुश-अप"
+   },
+   "group": "chest",
+   "muscle": {
+    "en": "Chest, triceps",
+    "hi": "छाती, ट्राइसेप्स"
+   },
+   "map": "chest_triceps",
+   "sets": 3,
+   "reps": {
+    "en": "8-12",
+    "hi": "8-12"
+   },
+   "restSec": 60,
+   "steps": {
+    "en": [
+     "Hands under your shoulders, legs straight",
+     "Lower your chest close to the floor",
+     "Push back up"
+    ],
+    "hi": [
+     "हाथ कंधों के नीचे, पैर सीधे रखें",
+     "छाती को ज़मीन के पास लाएँ",
+     "वापस ऊपर उठें"
+    ]
+   },
+   "breathing": {
+    "en": "Breathe out as you push",
+    "hi": "धकेलते समय साँस छोड़ें"
+   },
+   "mistake": {
+    "en": "Letting your hips drop",
+    "hi": "कूल्हे नीचे लटकाना"
+   }
+  },
+  {
+   "id": "wide_push_up",
+   "name": {
+    "en": "Wide Push-up",
+    "hi": "वाइड पुश-अप"
+   },
+   "group": "chest",
+   "muscle": {
+    "en": "Chest",
+    "hi": "छाती"
+   },
+   "map": "chest",
+   "sets": 3,
+   "reps": {
+    "en": "8-10",
+    "hi": "8-10"
+   },
+   "restSec": 60,
+   "steps": {
+    "en": [
+     "Place your hands wider than your shoulders",
+     "Lower your chest close to the floor",
+     "Push back up"
+    ],
+    "hi": [
+     "हाथ कंधों से चौड़े रखें",
+     "छाती को ज़मीन के पास लाएँ",
+     "वापस ऊपर उठें"
+    ]
+   },
+   "breathing": {
+    "en": "Breathe out as you push",
+    "hi": "धकेलते समय साँस छोड़ें"
+   },
+   "mistake": {
+    "en": "Going down only halfway",
+    "hi": "सिर्फ़ आधा नीचे जाना"
+   }
+  },
+  {
+   "id": "incline_push_up",
+   "name": {
+    "en": "Incline Push-up",
+    "hi": "इनक्लाइन पुश-अप"
+   },
+   "group": "chest",
+   "muscle": {
+    "en": "Chest, triceps",
+    "hi": "छाती, ट्राइसेप्स"
+   },
+   "map": "chest_triceps",
+   "sets": 3,
+   "reps": {
+    "en": "10-12",
+    "hi": "10-12"
+   },
+   "restSec": 60,
+   "steps": {
+    "en": [
+     "Put your hands on a steady bench",
+     "Lower your chest to the bench",
+     "Push back up"
+    ],
+    "hi": [
+     "हाथ मज़बूत बेंच पर रखें",
+     "छाती को बेंच तक लाएँ",
+     "वापस ऊपर उठें"
+    ]
+   },
+   "breathing": {
+    "en": "Breathe out as you push",
+    "hi": "धकेलते समय साँस छोड़ें"
+   },
+   "mistake": {
+    "en": "Bending at your waist",
+    "hi": "कमर से मुड़ना"
+   }
+  },
+  {
+   "id": "chest_dip",
+   "name": {
+    "en": "Chest Dip",
+    "hi": "चेस्ट डिप"
+   },
+   "group": "chest",
+   "muscle": {
+    "en": "Chest, triceps",
+    "hi": "छाती, ट्राइसेप्स"
+   },
+   "map": "chest_triceps",
+   "sets": 3,
+   "reps": {
+    "en": "6-8",
+    "hi": "6-8"
+   },
+   "restSec": 90,
+   "steps": {
+    "en": [
+     "Hold the bars with your arms straight",
+     "Lean forward a little and bend your elbows",
+     "Push yourself back up"
+    ],
+    "hi": [
+     "हाथ सीधे रखकर बार पकड़ें",
+     "थोड़ा आगे झुकें और कोहनी मोड़ें",
+     "वापस ऊपर उठें"
+    ]
+   },
+   "breathing": {
+    "en": "Breathe out as you push",
+    "hi": "धकेलते समय साँस छोड़ें"
+   },
+   "mistake": {
+    "en": "Going so low that your shoulders hurt",
+    "hi": "इतना नीचे जाना कि कंधे दुखें"
+   }
+  },
+  {
+   "id": "barbell_row",
+   "name": {
+    "en": "Barbell Row",
+    "hi": "बारबेल रो"
+   },
+   "group": "back",
+   "muscle": {
+    "en": "Back, biceps",
+    "hi": "पीठ, बाइसेप्स"
+   },
+   "map": "back_biceps",
+   "sets": 3,
+   "reps": {
+    "en": "8-10",
+    "hi": "8-10"
+   },
+   "restSec": 90,
+   "steps": {
+    "en": [
+     "Bend your knees a little and lean forward, back flat",
+     "Pull the bar to your stomach",
+     "Lower it slowly"
+    ],
+    "hi": [
+     "घुटने थोड़े मोड़ें, पीठ सीधी रखकर आगे झुकें",
+     "बार को पेट तक खींचें",
+     "धीरे-धीरे नीचे लाएँ"
+    ]
+   },
+   "breathing": {
+    "en": "Breathe out as you pull",
+    "hi": "खींचते समय साँस छोड़ें"
+   },
+   "mistake": {
+    "en": "Rounding your back",
+    "hi": "पीठ गोल करना"
+   }
+  },
+  {
+   "id": "bent_over_dumbbell_row",
+   "name": {
+    "en": "Bent-over Dumbbell Row",
+    "hi": "बेंट-ओवर डंबल रो"
+   },
+   "group": "back",
+   "muscle": {
+    "en": "Back, biceps",
+    "hi": "पीठ, बाइसेप्स"
+   },
+   "map": "back_biceps",
+   "sets": 3,
+   "reps": {
+    "en": "10",
+    "hi": "10"
+   },
+   "restSec": 60,
+   "steps": {
+    "en": [
+     "Lean forward with a flat back",
+     "Pull both dumbbells to your waist",
+     "Lower them slowly"
+    ],
+    "hi": [
+     "पीठ सीधी रखकर आगे झुकें",
+     "दोनों डंबल कमर तक खींचें",
+     "धीरे-धीरे नीचे लाएँ"
+    ]
+   },
+   "breathing": {
+    "en": "Breathe out as you pull",
+    "hi": "खींचते समय साँस छोड़ें"
+   },
+   "mistake": {
+    "en": "Standing up as you pull",
+    "hi": "खींचते समय खड़े हो जाना"
+   }
+  },
+  {
+   "id": "pull_up",
+   "name": {
+    "en": "Pull-up",
+    "hi": "पुल-अप"
+   },
+   "group": "back",
+   "muscle": {
+    "en": "Back, biceps",
+    "hi": "पीठ, बाइसेप्स"
+   },
+   "map": "back_biceps",
+   "sets": 3,
+   "reps": {
+    "en": "3-6",
+    "hi": "3-6"
+   },
+   "restSec": 90,
+   "steps": {
+    "en": [
+     "Hang from the bar, palms facing away",
+     "Pull until your chin is above the bar",
+     "Lower yourself slowly"
+    ],
+    "hi": [
+     "बार से लटकें, हथेली बाहर की ओर",
+     "ठोड़ी बार से ऊपर आने तक खींचें",
+     "धीरे-धीरे नीचे आएँ"
+    ]
+   },
+   "breathing": {
+    "en": "Breathe out as you pull",
+    "hi": "खींचते समय साँस छोड़ें"
+   },
+   "mistake": {
+    "en": "Kicking your legs to get up",
+    "hi": "पैर झटककर ऊपर जाना"
+   }
+  },
+  {
+   "id": "chin_up",
+   "name": {
+    "en": "Chin-up",
+    "hi": "चिन-अप"
+   },
+   "group": "back",
+   "muscle": {
+    "en": "Biceps, back",
+    "hi": "बाइसेप्स, पीठ"
+   },
+   "map": "back_biceps",
+   "sets": 3,
+   "reps": {
+    "en": "3-6",
+    "hi": "3-6"
+   },
+   "restSec": 90,
+   "steps": {
+    "en": [
+     "Hang from the bar, palms facing you",
+     "Pull until your chin is above the bar",
+     "Lower yourself slowly"
+    ],
+    "hi": [
+     "बार से लटकें, हथेली अपनी ओर",
+     "ठोड़ी बार से ऊपर आने तक खींचें",
+     "धीरे-धीरे नीचे आएँ"
+    ]
+   },
+   "breathing": {
+    "en": "Breathe out as you pull",
+    "hi": "खींचते समय साँस छोड़ें"
+   },
+   "mistake": {
+    "en": "Dropping down fast",
+    "hi": "झटके से नीचे आना"
+   }
+  },
+  {
+   "id": "inverted_row",
+   "name": {
+    "en": "Inverted Row",
+    "hi": "इनवर्टेड रो"
+   },
+   "group": "back",
+   "muscle": {
+    "en": "Back, biceps",
+    "hi": "पीठ, बाइसेप्स"
+   },
+   "map": "back_biceps",
+   "sets": 3,
+   "reps": {
+    "en": "8-10",
+    "hi": "8-10"
+   },
+   "restSec": 60,
+   "steps": {
+    "en": [
+     "Hang under a fixed bar with your heels on the floor",
+     "Pull your chest to the bar",
+     "Lower yourself slowly"
+    ],
+    "hi": [
+     "मज़बूत बार के नीचे लटकें, एड़ी ज़मीन पर",
+     "छाती को बार तक खींचें",
+     "धीरे-धीरे नीचे आएँ"
+    ]
+   },
+   "breathing": {
+    "en": "Breathe out as you pull",
+    "hi": "खींचते समय साँस छोड़ें"
+   },
+   "mistake": {
+    "en": "Letting your hips drop",
+    "hi": "कूल्हे नीचे लटकाना"
+   }
+  },
+  {
+   "id": "close_grip_pulldown",
+   "name": {
+    "en": "Close-grip Pulldown",
+    "hi": "क्लोज़-ग्रिप पुलडाउन"
+   },
+   "group": "back",
+   "muscle": {
+    "en": "Back, biceps",
+    "hi": "पीठ, बाइसेप्स"
+   },
+   "map": "back_biceps",
+   "sets": 3,
+   "reps": {
+    "en": "10-12",
+    "hi": "10-12"
+   },
+   "restSec": 60,
+   "steps": {
+    "en": [
+     "Sit with your thighs under the pad",
+     "Pull the handle to your upper chest",
+     "Let it rise slowly"
+    ],
+    "hi": [
+     "जाँघ पैड के नीचे रखकर बैठें",
+     "हैंडल को ऊपरी छाती तक खींचें",
+     "धीरे-धीरे ऊपर जाने दें"
+    ]
+   },
+   "breathing": {
+    "en": "Breathe out as you pull",
+    "hi": "खींचते समय साँस छोड़ें"
+   },
+   "mistake": {
+    "en": "Leaning far back",
+    "hi": "बहुत पीछे झुकना"
+   }
+  },
+  {
+   "id": "straight_arm_pulldown",
+   "name": {
+    "en": "Straight-arm Pulldown",
+    "hi": "स्ट्रेट-आर्म पुलडाउन"
+   },
+   "group": "back",
+   "muscle": {
+    "en": "Back",
+    "hi": "पीठ"
+   },
+   "map": "back",
+   "sets": 3,
+   "reps": {
+    "en": "12",
+    "hi": "12"
+   },
+   "restSec": 60,
+   "steps": {
+    "en": [
+     "Hold the bar with your arms almost straight",
+     "Push it down to your thighs",
+     "Let it rise slowly"
+    ],
+    "hi": [
+     "हाथ लगभग सीधे रखकर बार पकड़ें",
+     "बार को जाँघ तक नीचे लाएँ",
+     "धीरे-धीरे ऊपर जाने दें"
+    ]
+   },
+   "breathing": {
+    "en": "Breathe out as you press down",
+    "hi": "नीचे दबाते समय साँस छोड़ें"
+   },
+   "mistake": {
+    "en": "Bending your elbows a lot",
+    "hi": "कोहनी ज़्यादा मोड़ना"
+   }
+  },
+  {
+   "id": "dumbbell_pullover",
+   "name": {
+    "en": "Dumbbell Pullover",
+    "hi": "डंबल पुलओवर"
+   },
+   "group": "back",
+   "muscle": {
+    "en": "Chest, back",
+    "hi": "छाती, पीठ"
+   },
+   "map": "back_chest",
+   "sets": 3,
+   "reps": {
+    "en": "10-12",
+    "hi": "10-12"
+   },
+   "restSec": 60,
+   "steps": {
+    "en": [
+     "Lie flat and hold one dumbbell above your chest",
+     "Lower it slowly behind your head",
+     "Bring it back over your chest"
+    ],
+    "hi": [
+     "सीधे लेटें, एक डंबल छाती के ऊपर पकड़ें",
+     "धीरे-धीरे सिर के पीछे ले जाएँ",
+     "वापस छाती के ऊपर लाएँ"
+    ]
+   },
+   "breathing": {
+    "en": "Breathe out as you lift",
+    "hi": "उठाते समय साँस छोड़ें"
+   },
+   "mistake": {
+    "en": "Holding the dumbbell loosely",
+    "hi": "डंबल ढीला पकड़ना"
+   }
+  },
+  {
+   "id": "superman",
+   "name": {
+    "en": "Superman",
+    "hi": "सुपरमैन"
+   },
+   "group": "back",
+   "muscle": {
+    "en": "Lower back, glutes",
+    "hi": "निचली पीठ, कूल्हे"
+   },
+   "map": "back_glutes",
+   "sets": 3,
+   "reps": {
+    "en": "10",
+    "hi": "10"
+   },
+   "restSec": 45,
+   "steps": {
+    "en": [
+     "Lie on your stomach, arms in front",
+     "Lift your arms, chest and legs a little",
+     "Hold for 2 seconds, then lower"
+    ],
+    "hi": [
+     "पेट के बल लेटें, हाथ आगे रखें",
+     "हाथ, छाती और पैर थोड़ा उठाएँ",
+     "2 सेकंड रुकें, फिर नीचे लाएँ"
+    ]
+   },
+   "breathing": {
+    "en": "Breathe out as you lift",
+    "hi": "उठाते समय साँस छोड़ें"
+   },
+   "mistake": {
+    "en": "Jerking up fast",
+    "hi": "झटके से ऊपर उठना"
+   }
+  },
+  {
+   "id": "overhead_press",
+   "name": {
+    "en": "Barbell Overhead Press",
+    "hi": "बारबेल ओवरहेड प्रेस"
+   },
+   "group": "shoulders",
+   "muscle": {
+    "en": "Shoulders, triceps",
+    "hi": "कंधे, ट्राइसेप्स"
+   },
+   "map": "delts_triceps",
+   "sets": 3,
+   "reps": {
+    "en": "8-10",
+    "hi": "8-10"
+   },
+   "restSec": 90,
+   "steps": {
+    "en": [
+     "Stand tall with the bar at your shoulders",
+     "Push the bar above your head",
+     "Lower it slowly"
+    ],
+    "hi": [
+     "सीधे खड़े हों, बार कंधों के पास रखें",
+     "बार को सिर के ऊपर धकेलें",
+     "धीरे-धीरे नीचे लाएँ"
+    ]
+   },
+   "breathing": {
+    "en": "Breathe out as you push",
+    "hi": "धकेलते समय साँस छोड़ें"
+   },
+   "mistake": {
+    "en": "Arching your lower back",
+    "hi": "कमर पीछे मोड़ना"
+   }
+  },
+  {
+   "id": "front_raise",
+   "name": {
+    "en": "Front Raise",
+    "hi": "फ्रंट रेज़"
+   },
+   "group": "shoulders",
+   "muscle": {
+    "en": "Front shoulders",
+    "hi": "कंधे का अगला हिस्सा"
+   },
+   "map": "delts",
+   "sets": 3,
+   "reps": {
+    "en": "12",
+    "hi": "12"
+   },
+   "restSec": 60,
+   "steps": {
+    "en": [
+     "Stand tall, dumbbells in front of your thighs",
+     "Lift them to shoulder height",
+     "Lower slowly"
+    ],
+    "hi": [
+     "सीधे खड़े हों, डंबल जाँघ के सामने रखें",
+     "कंधों की ऊँचाई तक उठाएँ",
+     "धीरे-धीरे नीचे लाएँ"
+    ]
+   },
+   "breathing": {
+    "en": "Breathe out as you lift",
+    "hi": "उठाते समय साँस छोड़ें"
+   },
+   "mistake": {
+    "en": "Swinging the weights",
+    "hi": "वज़न झुलाना"
+   }
+  },
+  {
+   "id": "rear_delt_fly",
+   "name": {
+    "en": "Rear Delt Fly",
+    "hi": "रियर डेल्ट फ्लाई"
+   },
+   "group": "shoulders",
+   "muscle": {
+    "en": "Back of shoulders",
+    "hi": "कंधे का पिछला हिस्सा"
+   },
+   "map": "back_delts",
+   "sets": 3,
+   "reps": {
+    "en": "12",
+    "hi": "12"
+   },
+   "restSec": 60,
+   "steps": {
+    "en": [
+     "Lean forward with a flat back",
+     "Open your arms out to the sides",
+     "Lower slowly"
+    ],
+    "hi": [
+     "पीठ सीधी रखकर आगे झुकें",
+     "दोनों हाथ बगल में खोलें",
+     "धीरे-धीरे नीचे लाएँ"
+    ]
+   },
+   "breathing": {
+    "en": "Breathe out as you lift",
+    "hi": "उठाते समय साँस छोड़ें"
+   },
+   "mistake": {
+    "en": "Using too much weight",
+    "hi": "ज़्यादा वज़न लेना"
+   }
+  },
+  {
+   "id": "upright_row",
+   "name": {
+    "en": "Upright Row",
+    "hi": "अपराइट रो"
+   },
+   "group": "shoulders",
+   "muscle": {
+    "en": "Shoulders",
+    "hi": "कंधे"
+   },
+   "map": "delts",
+   "sets": 3,
+   "reps": {
+    "en": "10-12",
+    "hi": "10-12"
+   },
+   "restSec": 60,
+   "steps": {
+    "en": [
+     "Hold the bar in front of your thighs",
+     "Pull it up to your chest, elbows leading",
+     "Lower it slowly"
+    ],
+    "hi": [
+     "बार को जाँघ के सामने पकड़ें",
+     "कोहनी ऊपर रखते हुए छाती तक खींचें",
+     "धीरे-धीरे नीचे लाएँ"
+    ]
+   },
+   "breathing": {
+    "en": "Breathe out as you pull",
+    "hi": "खींचते समय साँस छोड़ें"
+   },
+   "mistake": {
+    "en": "Lifting your elbows above your shoulders",
+    "hi": "कोहनी कंधों से ऊपर ले जाना"
+   }
+  },
+  {
+   "id": "pike_push_up",
+   "name": {
+    "en": "Pike Push-up",
+    "hi": "पाइक पुश-अप"
+   },
+   "group": "shoulders",
+   "muscle": {
+    "en": "Shoulders, triceps",
+    "hi": "कंधे, ट्राइसेप्स"
+   },
+   "map": "delts_triceps",
+   "sets": 3,
+   "reps": {
+    "en": "6-8",
+    "hi": "6-8"
+   },
+   "restSec": 60,
+   "steps": {
+    "en": [
+     "Hands and feet on the floor, hips high",
+     "Bend your elbows and lower your head",
+     "Push back up"
+    ],
+    "hi": [
+     "हाथ और पैर ज़मीन पर, कूल्हे ऊँचे रखें",
+     "कोहनी मोड़कर सिर नीचे लाएँ",
+     "वापस ऊपर उठें"
+    ]
+   },
+   "breathing": {
+    "en": "Breathe out as you push",
+    "hi": "धकेलते समय साँस छोड़ें"
+   },
+   "mistake": {
+    "en": "Hitting your head on the floor",
+    "hi": "सिर ज़मीन से टकराना"
+   }
+  },
+  {
+   "id": "barbell_curl",
+   "name": {
+    "en": "Barbell Curl",
+    "hi": "बारबेल कर्ल"
+   },
+   "group": "arms",
+   "muscle": {
+    "en": "Biceps",
+    "hi": "बाइसेप्स"
+   },
+   "map": "biceps",
+   "sets": 3,
+   "reps": {
+    "en": "10",
+    "hi": "10"
+   },
+   "restSec": 60,
+   "steps": {
+    "en": [
+     "Stand tall, palms facing up",
+     "Bend your elbows to lift the bar",
+     "Lower it slowly"
+    ],
+    "hi": [
+     "सीधे खड़े हों, हथेली ऊपर की ओर",
+     "कोहनी मोड़कर बार उठाएँ",
+     "धीरे-धीरे नीचे लाएँ"
+    ]
+   },
+   "breathing": {
+    "en": "Breathe out as you lift",
+    "hi": "उठाते समय साँस छोड़ें"
+   },
+   "mistake": {
+    "en": "Leaning back to lift",
+    "hi": "पीछे झुककर उठाना"
+   }
+  },
+  {
+   "id": "cable_curl",
+   "name": {
+    "en": "Cable Curl",
+    "hi": "केबल कर्ल"
+   },
+   "group": "arms",
+   "muscle": {
+    "en": "Biceps",
+    "hi": "बाइसेप्स"
+   },
+   "map": "biceps",
+   "sets": 3,
+   "reps": {
+    "en": "12",
+    "hi": "12"
+   },
+   "restSec": 60,
+   "steps": {
+    "en": [
+     "Stand facing the low pulley",
+     "Bend your elbows to lift the bar",
+     "Lower it slowly"
+    ],
+    "hi": [
+     "नीचे वाली पुली के सामने खड़े हों",
+     "कोहनी मोड़कर बार उठाएँ",
+     "धीरे-धीरे नीचे लाएँ"
+    ]
+   },
+   "breathing": {
+    "en": "Breathe out as you lift",
+    "hi": "उठाते समय साँस छोड़ें"
+   },
+   "mistake": {
+    "en": "Moving your elbows forward",
+    "hi": "कोहनी आगे ले जाना"
+   }
+  },
+  {
+   "id": "skull_crusher",
+   "name": {
+    "en": "Skull Crusher",
+    "hi": "स्कल क्रशर"
+   },
+   "group": "arms",
+   "muscle": {
+    "en": "Triceps",
+    "hi": "ट्राइसेप्स"
+   },
+   "map": "triceps",
+   "sets": 3,
+   "reps": {
+    "en": "10",
+    "hi": "10"
+   },
+   "restSec": 60,
+   "steps": {
+    "en": [
+     "Lie flat and hold a light bar above you",
+     "Bend only your elbows, bar towards your forehead",
+     "Straighten your arms"
+    ],
+    "hi": [
+     "सीधे लेटें, हल्का बार ऊपर पकड़ें",
+     "सिर्फ़ कोहनी मोड़ें, बार माथे की ओर लाएँ",
+     "हाथ सीधे करें"
+    ]
+   },
+   "breathing": {
+    "en": "Breathe out as you push",
+    "hi": "धकेलते समय साँस छोड़ें"
+   },
+   "mistake": {
+    "en": "Lowering the bar fast",
+    "hi": "बार झटके से नीचे लाना"
+   }
+  },
+  {
+   "id": "close_grip_bench_press",
+   "name": {
+    "en": "Close-grip Bench Press",
+    "hi": "क्लोज़-ग्रिप बेंच प्रेस"
+   },
+   "group": "arms",
+   "muscle": {
+    "en": "Triceps, chest",
+    "hi": "ट्राइसेप्स, छाती"
+   },
+   "map": "chest_triceps",
+   "sets": 3,
+   "reps": {
+    "en": "8-10",
+    "hi": "8-10"
+   },
+   "restSec": 90,
+   "steps": {
+    "en": [
+     "Lie flat, hands shoulder-width on the bar",
+     "Lower the bar with elbows close to your body",
+     "Push it straight up"
+    ],
+    "hi": [
+     "सीधे लेटें, हाथ कंधों जितनी दूरी पर रखें",
+     "कोहनी शरीर के पास रखकर बार नीचे लाएँ",
+     "सीधा ऊपर धकेलें"
+    ]
+   },
+   "breathing": {
+    "en": "Breathe out as you push",
+    "hi": "धकेलते समय साँस छोड़ें"
+   },
+   "mistake": {
+    "en": "Hands too close together",
+    "hi": "हाथ बहुत पास-पास रखना"
+   }
+  },
+  {
+   "id": "overhead_triceps_extension",
+   "name": {
+    "en": "Overhead Triceps Extension",
+    "hi": "ओवरहेड ट्राइसेप्स एक्सटेंशन"
+   },
+   "group": "arms",
+   "muscle": {
+    "en": "Triceps",
+    "hi": "ट्राइसेप्स"
+   },
+   "map": "triceps",
+   "sets": 3,
+   "reps": {
+    "en": "10-12",
+    "hi": "10-12"
+   },
+   "restSec": 60,
+   "steps": {
+    "en": [
+     "Hold one dumbbell above your head with both hands",
+     "Lower it slowly behind your head",
+     "Straighten your arms"
+    ],
+    "hi": [
+     "दोनों हाथों से एक डंबल सिर के ऊपर पकड़ें",
+     "धीरे-धीरे सिर के पीछे लाएँ",
+     "हाथ सीधे करें"
+    ]
+   },
+   "breathing": {
+    "en": "Breathe out as you lift",
+    "hi": "उठाते समय साँस छोड़ें"
+   },
+   "mistake": {
+    "en": "Elbows opening wide",
+    "hi": "कोहनियाँ बाहर फैलाना"
+   }
+  },
+  {
+   "id": "triceps_kickback",
+   "name": {
+    "en": "Triceps Kickback",
+    "hi": "ट्राइसेप्स किकबैक"
+   },
+   "group": "arms",
+   "muscle": {
+    "en": "Triceps",
+    "hi": "ट्राइसेप्स"
+   },
+   "map": "triceps",
+   "sets": 3,
+   "reps": {
+    "en": "12",
+    "hi": "12"
+   },
+   "restSec": 60,
+   "steps": {
+    "en": [
+     "Lean forward, elbows close to your body",
+     "Straighten your arms behind you",
+     "Bend your elbows slowly"
+    ],
+    "hi": [
+     "आगे झुकें, कोहनी शरीर के पास रखें",
+     "हाथ पीछे की ओर सीधे करें",
+     "धीरे-धीरे कोहनी मोड़ें"
+    ]
+   },
+   "breathing": {
+    "en": "Breathe out as your arms straighten",
+    "hi": "हाथ सीधे करते समय साँस छोड़ें"
+   },
+   "mistake": {
+    "en": "Swinging your arms",
+    "hi": "हाथ झुलाना"
+   }
+  },
+  {
+   "id": "bench_dip",
+   "name": {
+    "en": "Bench Dip",
+    "hi": "बेंच डिप"
+   },
+   "group": "arms",
+   "muscle": {
+    "en": "Triceps",
+    "hi": "ट्राइसेप्स"
+   },
+   "map": "triceps",
+   "sets": 3,
+   "reps": {
+    "en": "8-10",
+    "hi": "8-10"
+   },
+   "restSec": 60,
+   "steps": {
+    "en": [
+     "Hands on the bench behind you, legs in front",
+     "Bend your elbows and lower your hips",
+     "Push back up"
+    ],
+    "hi": [
+     "हाथ पीछे बेंच पर, पैर आगे रखें",
+     "कोहनी मोड़कर कूल्हे नीचे लाएँ",
+     "वापस ऊपर उठें"
+    ]
+   },
+   "breathing": {
+    "en": "Breathe out as you push",
+    "hi": "धकेलते समय साँस छोड़ें"
+   },
+   "mistake": {
+    "en": "Going too low",
+    "hi": "बहुत नीचे जाना"
+   }
+  },
+  {
+   "id": "diamond_push_up",
+   "name": {
+    "en": "Diamond Push-up",
+    "hi": "डायमंड पुश-अप"
+   },
+   "group": "arms",
+   "muscle": {
+    "en": "Triceps, chest",
+    "hi": "ट्राइसेप्स, छाती"
+   },
+   "map": "chest_triceps",
+   "sets": 3,
+   "reps": {
+    "en": "5-8",
+    "hi": "5-8"
+   },
+   "restSec": 60,
+   "steps": {
+    "en": [
+     "Put your hands together under your chest",
+     "Lower your chest to your hands",
+     "Push back up"
+    ],
+    "hi": [
+     "दोनों हाथ छाती के नीचे मिलाकर रखें",
+     "छाती को हाथों तक लाएँ",
+     "वापस ऊपर उठें"
+    ]
+   },
+   "breathing": {
+    "en": "Breathe out as you push",
+    "hi": "धकेलते समय साँस छोड़ें"
+   },
+   "mistake": {
+    "en": "Letting your hips drop",
+    "hi": "कूल्हे नीचे लटकाना"
+   }
+  },
+  {
+   "id": "barbell_squat",
+   "name": {
+    "en": "Barbell Squat",
+    "hi": "बारबेल स्क्वाट"
+   },
+   "group": "legs",
+   "muscle": {
+    "en": "Thighs, glutes",
+    "hi": "जाँघ, कूल्हे"
+   },
+   "map": "glutes_quads",
+   "sets": 3,
+   "reps": {
+    "en": "8-10",
+    "hi": "8-10"
+   },
+   "restSec": 90,
+   "steps": {
+    "en": [
+     "Rest the bar on your upper back, not your neck",
+     "Sit down slowly with your chest up",
+     "Push through your heels to stand"
+    ],
+    "hi": [
+     "बार को ऊपरी पीठ पर रखें, गर्दन पर नहीं",
+     "छाती ऊपर रखकर धीरे-धीरे बैठें",
+     "एड़ी से ज़ोर लगाकर उठें"
+    ]
+   },
+   "breathing": {
+    "en": "Breathe out as you stand",
+    "hi": "उठते समय साँस छोड़ें"
+   },
+   "mistake": {
+    "en": "Knees falling inward",
+    "hi": "घुटने अंदर गिरना"
+   }
+  },
+  {
+   "id": "bodyweight_squat",
+   "name": {
+    "en": "Bodyweight Squat",
+    "hi": "बॉडीवेट स्क्वाट"
+   },
+   "group": "legs",
+   "muscle": {
+    "en": "Thighs, glutes",
+    "hi": "जाँघ, कूल्हे"
+   },
+   "map": "glutes_quads",
+   "sets": 3,
+   "reps": {
+    "en": "12-15",
+    "hi": "12-15"
+   },
+   "restSec": 60,
+   "steps": {
+    "en": [
+     "Stand with feet shoulder-width apart",
+     "Sit down as if onto a chair",
+     "Push through your heels to stand"
+    ],
+    "hi": [
+     "पैर कंधों जितनी दूरी पर रखें",
+     "कुर्सी पर बैठने जैसा नीचे जाएँ",
+     "एड़ी से ज़ोर लगाकर उठें"
+    ]
+   },
+   "breathing": {
+    "en": "Breathe out as you stand",
+    "hi": "उठते समय साँस छोड़ें"
+   },
+   "mistake": {
+    "en": "Lifting your heels",
+    "hi": "एड़ी उठाना"
+   }
+  },
+  {
+   "id": "sumo_squat",
+   "name": {
+    "en": "Sumo Squat",
+    "hi": "सूमो स्क्वाट"
+   },
+   "group": "legs",
+   "muscle": {
+    "en": "Inner thighs, glutes",
+    "hi": "अंदरूनी जाँघ, कूल्हे"
+   },
+   "map": "glutes_quads",
+   "sets": 3,
+   "reps": {
+    "en": "10-12",
+    "hi": "10-12"
+   },
+   "restSec": 60,
+   "steps": {
+    "en": [
+     "Stand wide, toes turned out, dumbbell in the middle",
+     "Bend your knees and go straight down",
+     "Push through your heels to stand"
+    ],
+    "hi": [
+     "पैर चौड़े, पंजे बाहर, डंबल बीच में पकड़ें",
+     "घुटने मोड़कर सीधे नीचे जाएँ",
+     "एड़ी से ज़ोर लगाकर उठें"
+    ]
+   },
+   "breathing": {
+    "en": "Breathe out as you stand",
+    "hi": "उठते समय साँस छोड़ें"
+   },
+   "mistake": {
+    "en": "Leaning far forward",
+    "hi": "बहुत आगे झुकना"
+   }
+  },
+  {
+   "id": "deadlift",
+   "name": {
+    "en": "Barbell Deadlift",
+    "hi": "बारबेल डेडलिफ्ट"
+   },
+   "group": "legs",
+   "muscle": {
+    "en": "Back of thighs, glutes, back",
+    "hi": "जाँघ का पिछला हिस्सा, कूल्हे, पीठ"
+   },
+   "map": "back_glutes_hams",
+   "sets": 3,
+   "reps": {
+    "en": "6-8",
+    "hi": "6-8"
+   },
+   "restSec": 120,
+   "steps": {
+    "en": [
+     "Stand close to the bar, back flat, and hold it",
+     "Push the floor away and stand up",
+     "Lower the bar close to your legs"
+    ],
+    "hi": [
+     "बार के पास खड़े हों, पीठ सीधी रखकर पकड़ें",
+     "पैरों से ज़मीन दबाकर खड़े हों",
+     "बार को पैरों के पास रखते हुए नीचे लाएँ"
+    ]
+   },
+   "breathing": {
+    "en": "Breathe out as you stand",
+    "hi": "उठते समय साँस छोड़ें"
+   },
+   "mistake": {
+    "en": "Rounding your back. Learn this one with a trainer.",
+    "hi": "पीठ गोल करना। इसे ट्रेनर के साथ सीखें।"
+   }
+  },
+  {
+   "id": "good_morning",
+   "name": {
+    "en": "Good Morning",
+    "hi": "गुड मॉर्निंग"
+   },
+   "group": "legs",
+   "muscle": {
+    "en": "Back of thighs, glutes",
+    "hi": "जाँघ का पिछला हिस्सा, कूल्हे"
+   },
+   "map": "glutes_hams",
+   "sets": 3,
+   "reps": {
+    "en": "10",
+    "hi": "10"
+   },
+   "restSec": 90,
+   "steps": {
+    "en": [
+     "Rest a light bar on your upper back",
+     "Push your hips back and lean forward",
+     "Stand tall again"
+    ],
+    "hi": [
+     "हल्का बार ऊपरी पीठ पर रखें",
+     "कूल्हे पीछे ले जाकर आगे झुकें",
+     "फिर से सीधे खड़े हों"
+    ]
+   },
+   "breathing": {
+    "en": "Breathe out as you stand",
+    "hi": "उठते समय साँस छोड़ें"
+   },
+   "mistake": {
+    "en": "Rounding your back",
+    "hi": "पीठ गोल करना"
+   }
+  },
+  {
+   "id": "lunge",
+   "name": {
+    "en": "Dumbbell Lunge",
+    "hi": "डंबल लंज"
+   },
+   "group": "legs",
+   "muscle": {
+    "en": "Thighs, glutes",
+    "hi": "जाँघ, कूल्हे"
+   },
+   "map": "glutes_quads",
+   "sets": 3,
+   "reps": {
+    "en": "10 each side",
+    "hi": "हर तरफ़ 10"
+   },
+   "restSec": 60,
+   "steps": {
+    "en": [
+     "Step one foot forward, dumbbells by your sides",
+     "Bend both knees and go straight down",
+     "Push up through your front heel"
+    ],
+    "hi": [
+     "एक पैर आगे रखें, डंबल बगल में",
+     "दोनों घुटने मोड़कर सीधे नीचे जाएँ",
+     "आगे वाली एड़ी से ज़ोर लगाकर उठें"
+    ]
+   },
+   "breathing": {
+    "en": "Breathe out as you stand",
+    "hi": "उठते समय साँस छोड़ें"
+   },
+   "mistake": {
+    "en": "Front knee falling inward",
+    "hi": "आगे का घुटना अंदर गिरना"
+   }
+  },
+  {
+   "id": "bulgarian_split_squat",
+   "name": {
+    "en": "Bulgarian Split Squat",
+    "hi": "बल्गेरियन स्प्लिट स्क्वाट"
+   },
+   "group": "legs",
+   "muscle": {
+    "en": "Thighs, glutes",
+    "hi": "जाँघ, कूल्हे"
+   },
+   "map": "glutes_quads",
+   "sets": 3,
+   "reps": {
+    "en": "8 each side",
+    "hi": "हर तरफ़ 8"
+   },
+   "restSec": 90,
+   "steps": {
+    "en": [
+     "Rest your back foot on a bench",
+     "Bend your front knee and go down",
+     "Push up through your front heel"
+    ],
+    "hi": [
+     "पीछे वाला पैर बेंच पर रखें",
+     "आगे का घुटना मोड़कर नीचे जाएँ",
+     "आगे वाली एड़ी से ज़ोर लगाकर उठें"
+    ]
+   },
+   "breathing": {
+    "en": "Breathe out as you stand",
+    "hi": "उठते समय साँस छोड़ें"
+   },
+   "mistake": {
+    "en": "Front foot too close to the bench",
+    "hi": "आगे का पैर बेंच के बहुत पास रखना"
+   }
+  },
+  {
+   "id": "step_up",
+   "name": {
+    "en": "Step-up",
+    "hi": "स्टेप-अप"
+   },
+   "group": "legs",
+   "muscle": {
+    "en": "Thighs, glutes",
+    "hi": "जाँघ, कूल्हे"
+   },
+   "map": "glutes_quads",
+   "sets": 3,
+   "reps": {
+    "en": "10 each side",
+    "hi": "हर तरफ़ 10"
+   },
+   "restSec": 60,
+   "steps": {
+    "en": [
+     "Put one whole foot on a steady box",
+     "Push up until you stand on the box",
+     "Step down slowly"
+    ],
+    "hi": [
+     "एक पूरा पैर मज़बूत बॉक्स पर रखें",
+     "ज़ोर लगाकर बॉक्स पर खड़े हों",
+     "धीरे-धीरे नीचे उतरें"
+    ]
+   },
+   "breathing": {
+    "en": "Breathe out as you stand",
+    "hi": "उठते समय साँस छोड़ें"
+   },
+   "mistake": {
+    "en": "Jumping off the back foot",
+    "hi": "पीछे वाले पैर से उछलना"
+   }
+  },
+  {
+   "id": "side_lunge",
+   "name": {
+    "en": "Side Lunge",
+    "hi": "साइड लंज"
+   },
+   "group": "legs",
+   "muscle": {
+    "en": "Thighs, glutes",
+    "hi": "जाँघ, कूल्हे"
+   },
+   "map": "glutes_quads",
+   "sets": 3,
+   "reps": {
+    "en": "8 each side",
+    "hi": "हर तरफ़ 8"
+   },
+   "restSec": 60,
+   "steps": {
+    "en": [
+     "Stand with your feet wide",
+     "Bend one knee and sit to that side",
+     "Push back to the middle"
+    ],
+    "hi": [
+     "पैर चौड़े करके खड़े हों",
+     "एक घुटना मोड़कर उसी तरफ़ बैठें",
+     "वापस बीच में आएँ"
+    ]
+   },
+   "breathing": {
+    "en": "Breathe out as you stand",
+    "hi": "उठते समय साँस छोड़ें"
+   },
+   "mistake": {
+    "en": "Lifting the heel of the bent leg",
+    "hi": "मुड़े पैर की एड़ी उठाना"
+   }
+  },
+  {
+   "id": "hip_thrust",
+   "name": {
+    "en": "Barbell Hip Thrust",
+    "hi": "बारबेल हिप थ्रस्ट"
+   },
+   "group": "legs",
+   "muscle": {
+    "en": "Glutes, back of thighs",
+    "hi": "कूल्हे, जाँघ का पिछला हिस्सा"
+   },
+   "map": "glutes_hams",
+   "sets": 3,
+   "reps": {
+    "en": "10",
+    "hi": "10"
+   },
+   "restSec": 90,
+   "steps": {
+    "en": [
+     "Upper back on the bench, padded bar on your hips",
+     "Lift your hips until your body is flat",
+     "Lower them slowly"
+    ],
+    "hi": [
+     "ऊपरी पीठ बेंच पर, पैड लगा बार कूल्हों पर रखें",
+     "शरीर सीधा होने तक कूल्हे उठाएँ",
+     "धीरे-धीरे नीचे लाएँ"
+    ]
+   },
+   "breathing": {
+    "en": "Breathe out as you lift",
+    "hi": "उठाते समय साँस छोड़ें"
+   },
+   "mistake": {
+    "en": "Arching your lower back",
+    "hi": "कमर ज़्यादा मोड़ना"
+   }
+  },
+  {
+   "id": "wall_sit",
+   "name": {
+    "en": "Wall Sit",
+    "hi": "वॉल सिट"
+   },
+   "group": "legs",
+   "muscle": {
+    "en": "Thighs",
+    "hi": "जाँघ"
+   },
+   "map": "quads",
+   "sets": 3,
+   "reps": {
+    "en": "20-30 sec",
+    "hi": "20-30 सेकंड"
+   },
+   "restSec": 60,
+   "steps": {
+    "en": [
+     "Lean your back flat on a wall",
+     "Slide down until your knees are bent like on a chair",
+     "Hold still"
+    ],
+    "hi": [
+     "पीठ दीवार से लगाएँ",
+     "कुर्सी जैसी पोज़ीशन तक नीचे सरकें",
+     "वहीं रुकें"
+    ]
+   },
+   "breathing": {
+    "en": "Keep breathing normally",
+    "hi": "सामान्य साँस लेते रहें"
+   },
+   "mistake": {
+    "en": "Pushing on your knees with your hands",
+    "hi": "हाथों से घुटनों पर ज़ोर देना"
+   },
+   "seconds": 30
+  },
+  {
+   "id": "donkey_kick",
+   "name": {
+    "en": "Donkey Kick",
+    "hi": "डॉन्की किक"
+   },
+   "group": "legs",
+   "muscle": {
+    "en": "Glutes",
+    "hi": "कूल्हे"
+   },
+   "map": "glutes",
+   "sets": 3,
+   "reps": {
+    "en": "12 each side",
+    "hi": "हर तरफ़ 12"
+   },
+   "restSec": 45,
+   "steps": {
+    "en": [
+     "Hands and knees on the mat",
+     "Lift one bent leg up behind you",
+     "Lower it slowly"
+    ],
+    "hi": [
+     "हाथ और घुटने मैट पर रखें",
+     "एक मुड़ा पैर पीछे ऊपर उठाएँ",
+     "धीरे-धीरे नीचे लाएँ"
+    ]
+   },
+   "breathing": {
+    "en": "Breathe out as you lift",
+    "hi": "उठाते समय साँस छोड़ें"
+   },
+   "mistake": {
+    "en": "Arching your lower back",
+    "hi": "कमर ज़्यादा मोड़ना"
+   }
+  },
+  {
+   "id": "fire_hydrant",
+   "name": {
+    "en": "Fire Hydrant",
+    "hi": "फायर हाइड्रेंट"
+   },
+   "group": "legs",
+   "muscle": {
+    "en": "Side of hips",
+    "hi": "कूल्हे का बाहरी हिस्सा"
+   },
+   "map": "glutes",
+   "sets": 3,
+   "reps": {
+    "en": "12 each side",
+    "hi": "हर तरफ़ 12"
+   },
+   "restSec": 45,
+   "steps": {
+    "en": [
+     "Hands and knees on the mat",
+     "Lift one bent knee out to the side",
+     "Lower it slowly"
+    ],
+    "hi": [
+     "हाथ और घुटने मैट पर रखें",
+     "एक मुड़ा घुटना बगल में उठाएँ",
+     "धीरे-धीरे नीचे लाएँ"
+    ]
+   },
+   "breathing": {
+    "en": "Breathe out as you lift",
+    "hi": "उठाते समय साँस छोड़ें"
+   },
+   "mistake": {
+    "en": "Tilting your whole body",
+    "hi": "पूरे शरीर को झुकाना"
+   }
+  },
+  {
+   "id": "side_lying_leg_raise",
+   "name": {
+    "en": "Side-lying Leg Raise",
+    "hi": "साइड-लाइंग लेग रेज़"
+   },
+   "group": "legs",
+   "muscle": {
+    "en": "Side of hips",
+    "hi": "कूल्हे का बाहरी हिस्सा"
+   },
+   "map": "glutes",
+   "sets": 3,
+   "reps": {
+    "en": "12 each side",
+    "hi": "हर तरफ़ 12"
+   },
+   "restSec": 45,
+   "steps": {
+    "en": [
+     "Lie on your side with your legs straight",
+     "Lift the top leg",
+     "Lower it slowly"
+    ],
+    "hi": [
+     "करवट लेकर लेटें, पैर सीधे रखें",
+     "ऊपर वाला पैर उठाएँ",
+     "धीरे-धीरे नीचे लाएँ"
+    ]
+   },
+   "breathing": {
+    "en": "Breathe out as you lift",
+    "hi": "उठाते समय साँस छोड़ें"
+   },
+   "mistake": {
+    "en": "Rolling backwards",
+    "hi": "पीछे की ओर लुढ़कना"
+   }
+  },
+  {
+   "id": "single_leg_glute_bridge",
+   "name": {
+    "en": "Single-leg Glute Bridge",
+    "hi": "सिंगल-लेग ग्लूट ब्रिज"
+   },
+   "group": "legs",
+   "muscle": {
+    "en": "Glutes, back of thighs",
+    "hi": "कूल्हे, जाँघ का पिछला हिस्सा"
+   },
+   "map": "glutes_hams",
+   "sets": 3,
+   "reps": {
+    "en": "8 each side",
+    "hi": "हर तरफ़ 8"
+   },
+   "restSec": 60,
+   "steps": {
+    "en": [
+     "Lie on your back, one foot down, one leg straight",
+     "Lift your hips",
+     "Lower them slowly"
+    ],
+    "hi": [
+     "पीठ के बल लेटें, एक पैर ज़मीन पर, एक सीधा",
+     "कूल्हे ऊपर उठाएँ",
+     "धीरे-धीरे नीचे लाएँ"
+    ]
+   },
+   "breathing": {
+    "en": "Breathe out as you lift",
+    "hi": "उठाते समय साँस छोड़ें"
+   },
+   "mistake": {
+    "en": "One hip dropping lower",
+    "hi": "एक तरफ़ का कूल्हा नीचे गिरना"
+   }
+  },
+  {
+   "id": "standing_dumbbell_calf_raise",
+   "name": {
+    "en": "Dumbbell Calf Raise",
+    "hi": "डंबल काफ रेज़"
+   },
+   "group": "legs",
+   "muscle": {
+    "en": "Calves",
+    "hi": "पिंडली"
+   },
+   "map": "calves",
+   "sets": 3,
+   "reps": {
+    "en": "15",
+    "hi": "15"
+   },
+   "restSec": 45,
+   "steps": {
+    "en": [
+     "Stand tall with a dumbbell in each hand",
+     "Rise up on your toes",
+     "Lower your heels slowly"
+    ],
+    "hi": [
+     "सीधे खड़े हों, हर हाथ में एक डंबल लें",
+     "पंजों पर ऊपर उठें",
+     "धीरे-धीरे एड़ी नीचे लाएँ"
+    ]
+   },
+   "breathing": {
+    "en": "Breathe out as you lift",
+    "hi": "उठाते समय साँस छोड़ें"
+   },
+   "mistake": {
+    "en": "Bouncing fast",
+    "hi": "जल्दी-जल्दी उछलना"
+   }
+  },
+  {
+   "id": "high_plank",
+   "name": {
+    "en": "High Plank",
+    "hi": "हाई प्लैंक"
+   },
+   "group": "core",
+   "muscle": {
+    "en": "Stomach, shoulders",
+    "hi": "पेट, कंधे"
+   },
+   "map": "abs_delts",
+   "sets": 3,
+   "reps": {
+    "en": "20-30 sec",
+    "hi": "20-30 सेकंड"
+   },
+   "restSec": 45,
+   "steps": {
+    "en": [
+     "Hands under your shoulders, arms straight",
+     "Keep a straight line from head to heels",
+     "Hold still"
+    ],
+    "hi": [
+     "हाथ कंधों के नीचे, सीधे रखें",
+     "सिर से एड़ी तक सीधी लाइन रखें",
+     "वहीं रुकें"
+    ]
+   },
+   "breathing": {
+    "en": "Keep breathing normally",
+    "hi": "सामान्य साँस लेते रहें"
+   },
+   "mistake": {
+    "en": "Hips too high or too low",
+    "hi": "कूल्हे बहुत ऊपर या नीचे रखना"
+   },
+   "seconds": 30
+  },
+  {
+   "id": "side_plank",
+   "name": {
+    "en": "Side Plank",
+    "hi": "साइड प्लैंक"
+   },
+   "group": "core",
+   "muscle": {
+    "en": "Side of stomach",
+    "hi": "पेट का साइड हिस्सा"
+   },
+   "map": "abs",
+   "sets": 3,
+   "reps": {
+    "en": "15-20 sec each side",
+    "hi": "हर तरफ़ 15-20 सेकंड"
+   },
+   "restSec": 45,
+   "steps": {
+    "en": [
+     "Lie on your side, elbow under your shoulder",
+     "Lift your hips off the mat",
+     "Hold your body in a straight line"
+    ],
+    "hi": [
+     "करवट लें, कोहनी कंधे के नीचे रखें",
+     "कूल्हे मैट से ऊपर उठाएँ",
+     "शरीर सीधी लाइन में रोकें"
+    ]
+   },
+   "breathing": {
+    "en": "Keep breathing normally",
+    "hi": "सामान्य साँस लेते रहें"
+   },
+   "mistake": {
+    "en": "Letting your hips drop",
+    "hi": "कूल्हे नीचे लटकाना"
+   },
+   "seconds": 20
+  },
+  {
+   "id": "crunch",
+   "name": {
+    "en": "Crunch",
+    "hi": "क्रंच"
+   },
+   "group": "core",
+   "muscle": {
+    "en": "Stomach",
+    "hi": "पेट"
+   },
+   "map": "abs",
+   "sets": 3,
+   "reps": {
+    "en": "12-15",
+    "hi": "12-15"
+   },
+   "restSec": 45,
+   "steps": {
+    "en": [
+     "Lie on your back, knees bent, hands behind your head",
+     "Lift your shoulders off the mat",
+     "Lower slowly"
+    ],
+    "hi": [
+     "पीठ के बल लेटें, घुटने मुड़े, हाथ सिर के पीछे",
+     "कंधे मैट से ऊपर उठाएँ",
+     "धीरे-धीरे नीचे लाएँ"
+    ]
+   },
+   "breathing": {
+    "en": "Breathe out as you lift",
+    "hi": "उठाते समय साँस छोड़ें"
+   },
+   "mistake": {
+    "en": "Pulling your neck with your hands",
+    "hi": "हाथों से गर्दन खींचना"
+   }
+  },
+  {
+   "id": "sit_up",
+   "name": {
+    "en": "Sit-up",
+    "hi": "सिट-अप"
+   },
+   "group": "core",
+   "muscle": {
+    "en": "Stomach",
+    "hi": "पेट"
+   },
+   "map": "abs",
+   "sets": 3,
+   "reps": {
+    "en": "10",
+    "hi": "10"
+   },
+   "restSec": 45,
+   "steps": {
+    "en": [
+     "Lie on your back with your knees bent",
+     "Lift your body until you are sitting",
+     "Go back down slowly"
+    ],
+    "hi": [
+     "पीठ के बल लेटें, घुटने मोड़ें",
+     "शरीर उठाकर बैठने तक आएँ",
+     "धीरे-धीरे वापस लेटें"
+    ]
+   },
+   "breathing": {
+    "en": "Breathe out as you lift",
+    "hi": "उठाते समय साँस छोड़ें"
+   },
+   "mistake": {
+    "en": "Pulling your neck with your hands",
+    "hi": "हाथों से गर्दन खींचना"
+   }
+  },
+  {
+   "id": "bicycle_crunch",
+   "name": {
+    "en": "Bicycle Crunch",
+    "hi": "बाइसिकल क्रंच"
+   },
+   "group": "core",
+   "muscle": {
+    "en": "Stomach, sides",
+    "hi": "पेट, साइड"
+   },
+   "map": "abs",
+   "sets": 3,
+   "reps": {
+    "en": "10 each side",
+    "hi": "हर तरफ़ 10"
+   },
+   "restSec": 45,
+   "steps": {
+    "en": [
+     "Lie on your back, hands behind your head",
+     "Turn one elbow towards the opposite knee",
+     "Change sides, like riding a cycle"
+    ],
+    "hi": [
+     "पीठ के बल लेटें, हाथ सिर के पीछे रखें",
+     "एक कोहनी को दूसरी तरफ़ के घुटने की ओर घुमाएँ",
+     "साइकिल चलाने जैसे तरफ़ बदलें"
+    ]
+   },
+   "breathing": {
+    "en": "Breathe out as you turn",
+    "hi": "घूमते समय साँस छोड़ें"
+   },
+   "mistake": {
+    "en": "Going too fast",
+    "hi": "बहुत तेज़ करना"
+   }
+  },
+  {
+   "id": "russian_twist",
+   "name": {
+    "en": "Russian Twist",
+    "hi": "रशियन ट्विस्ट"
+   },
+   "group": "core",
+   "muscle": {
+    "en": "Stomach, sides",
+    "hi": "पेट, साइड"
+   },
+   "map": "abs",
+   "sets": 3,
+   "reps": {
+    "en": "10 each side",
+    "hi": "हर तरफ़ 10"
+   },
+   "restSec": 45,
+   "steps": {
+    "en": [
+     "Sit, lean back a little and lift your feet",
+     "Turn your chest and the weight to one side",
+     "Turn slowly to the other side"
+    ],
+    "hi": [
+     "बैठें, थोड़ा पीछे झुकें और पैर उठाएँ",
+     "छाती और वज़न एक तरफ़ घुमाएँ",
+     "धीरे-धीरे दूसरी तरफ़ घुमाएँ"
+    ]
+   },
+   "breathing": {
+    "en": "Breathe out as you turn",
+    "hi": "घूमते समय साँस छोड़ें"
+   },
+   "mistake": {
+    "en": "Rounding your back",
+    "hi": "पीठ गोल करना"
+   }
+  },
+  {
+   "id": "mountain_climber",
+   "name": {
+    "en": "Mountain Climber",
+    "hi": "माउंटेन क्लाइंबर"
+   },
+   "group": "core",
+   "muscle": {
+    "en": "Stomach, thighs",
+    "hi": "पेट, जाँघ"
+   },
+   "map": "abs_quads",
+   "sets": 3,
+   "reps": {
+    "en": "20 sec",
+    "hi": "20 सेकंड"
+   },
+   "restSec": 45,
+   "steps": {
+    "en": [
+     "Start with straight arms, body in one line",
+     "Bring one knee towards your chest",
+     "Change legs again and again"
+    ],
+    "hi": [
+     "हाथ सीधे, शरीर एक लाइन में रखें",
+     "एक घुटना छाती की ओर लाएँ",
+     "बार-बार पैर बदलें"
+    ]
+   },
+   "breathing": {
+    "en": "Keep breathing normally",
+    "hi": "सामान्य साँस लेते रहें"
+   },
+   "mistake": {
+    "en": "Hips going up high",
+    "hi": "कूल्हे बहुत ऊपर उठाना"
+   },
+   "seconds": 20
+  },
+  {
+   "id": "v_up",
+   "name": {
+    "en": "V-up",
+    "hi": "वी-अप"
+   },
+   "group": "core",
+   "muscle": {
+    "en": "Stomach",
+    "hi": "पेट"
+   },
+   "map": "abs",
+   "sets": 3,
+   "reps": {
+    "en": "6-8",
+    "hi": "6-8"
+   },
+   "restSec": 60,
+   "steps": {
+    "en": [
+     "Lie flat with your arms behind your head",
+     "Lift your arms and legs together into a V",
+     "Lower slowly"
+    ],
+    "hi": [
+     "सीधे लेटें, हाथ सिर के पीछे फैलाएँ",
+     "हाथ और पैर साथ उठाकर V बनाएँ",
+     "धीरे-धीरे नीचे लाएँ"
+    ]
+   },
+   "breathing": {
+    "en": "Breathe out as you lift",
+    "hi": "उठाते समय साँस छोड़ें"
+   },
+   "mistake": {
+    "en": "Dropping your legs fast",
+    "hi": "पैर झटके से गिराना"
+   }
+  },
+  {
+   "id": "flutter_kick",
+   "name": {
+    "en": "Flutter Kick",
+    "hi": "फ्लटर किक"
+   },
+   "group": "core",
+   "muscle": {
+    "en": "Lower stomach",
+    "hi": "निचला पेट"
+   },
+   "map": "abs",
+   "sets": 3,
+   "reps": {
+    "en": "20 sec",
+    "hi": "20 सेकंड"
+   },
+   "restSec": 45,
+   "steps": {
+    "en": [
+     "Lie on your back, hands by your sides",
+     "Lift both legs a little off the mat",
+     "Move them up and down in small kicks"
+    ],
+    "hi": [
+     "पीठ के बल लेटें, हाथ बगल में रखें",
+     "दोनों पैर मैट से थोड़ा ऊपर उठाएँ",
+     "छोटी-छोटी किक ऊपर-नीचे करें"
+    ]
+   },
+   "breathing": {
+    "en": "Keep breathing normally",
+    "hi": "सामान्य साँस लेते रहें"
+   },
+   "mistake": {
+    "en": "Lower back lifting off the mat",
+    "hi": "कमर मैट से उठना"
+   },
+   "seconds": 20
+  },
+  {
+   "id": "hanging_knee_raise",
+   "name": {
+    "en": "Hanging Knee Raise",
+    "hi": "हैंगिंग नी रेज़"
+   },
+   "group": "core",
+   "muscle": {
+    "en": "Lower stomach",
+    "hi": "निचला पेट"
+   },
+   "map": "abs",
+   "sets": 3,
+   "reps": {
+    "en": "8-10",
+    "hi": "8-10"
+   },
+   "restSec": 60,
+   "steps": {
+    "en": [
+     "Hang from the bar with straight arms",
+     "Lift both knees towards your chest",
+     "Lower your legs slowly"
+    ],
+    "hi": [
+     "हाथ सीधे रखकर बार से लटकें",
+     "दोनों घुटने छाती की ओर उठाएँ",
+     "धीरे-धीरे पैर नीचे लाएँ"
+    ]
+   },
+   "breathing": {
+    "en": "Breathe out as you lift",
+    "hi": "उठाते समय साँस छोड़ें"
+   },
+   "mistake": {
+    "en": "Swinging your body",
+    "hi": "शरीर को झुलाना"
+   }
+  },
+  {
+   "id": "jumping_jack",
+   "name": {
+    "en": "Jumping Jack",
+    "hi": "जंपिंग जैक"
+   },
+   "group": "cardio",
+   "muscle": {
+    "en": "Whole body",
+    "hi": "पूरा शरीर"
+   },
+   "map": "calves_delts_quads",
+   "sets": 3,
+   "reps": {
+    "en": "30 sec",
+    "hi": "30 सेकंड"
+   },
+   "restSec": 45,
+   "steps": {
+    "en": [
+     "Stand tall with your arms by your sides",
+     "Jump your feet apart and lift your arms",
+     "Jump back to the start"
+    ],
+    "hi": [
+     "सीधे खड़े हों, हाथ बगल में रखें",
+     "उछलकर पैर खोलें और हाथ ऊपर उठाएँ",
+     "उछलकर वापस आएँ"
+    ]
+   },
+   "breathing": {
+    "en": "Keep breathing normally",
+    "hi": "सामान्य साँस लेते रहें"
+   },
+   "mistake": {
+    "en": "Landing hard on your heels",
+    "hi": "एड़ी पर ज़ोर से उतरना"
+   },
+   "seconds": 30
+  },
+  {
+   "id": "high_knees",
+   "name": {
+    "en": "High Knees",
+    "hi": "हाई नीज़"
+   },
+   "group": "cardio",
+   "muscle": {
+    "en": "Thighs, calves, stomach",
+    "hi": "जाँघ, पिंडली, पेट"
+   },
+   "map": "abs_calves_quads",
+   "sets": 3,
+   "reps": {
+    "en": "20 sec",
+    "hi": "20 सेकंड"
+   },
+   "restSec": 45,
+   "steps": {
+    "en": [
+     "Stand tall",
+     "Run on the spot and lift your knees high",
+     "Swing your arms and land softly"
+    ],
+    "hi": [
+     "सीधे खड़े हों",
+     "एक जगह दौड़ें और घुटने ऊँचे उठाएँ",
+     "हाथ चलाएँ और हल्के से उतरें"
+    ]
+   },
+   "breathing": {
+    "en": "Keep breathing normally",
+    "hi": "सामान्य साँस लेते रहें"
+   },
+   "mistake": {
+    "en": "Leaning back",
+    "hi": "पीछे झुकना"
+   },
+   "seconds": 20
+  },
+  {
+   "id": "butt_kick",
+   "name": {
+    "en": "Butt Kicks",
+    "hi": "बट किक्स"
+   },
+   "group": "cardio",
+   "muscle": {
+    "en": "Back of thighs, calves",
+    "hi": "जाँघ का पिछला हिस्सा, पिंडली"
+   },
+   "map": "calves_hams",
+   "sets": 3,
+   "reps": {
+    "en": "30 sec",
+    "hi": "30 सेकंड"
+   },
+   "restSec": 45,
+   "steps": {
+    "en": [
+     "Stand tall",
+     "Run on the spot and bring your heels to your hips",
+     "Swing your arms and land softly"
+    ],
+    "hi": [
+     "सीधे खड़े हों",
+     "एक जगह दौड़ें और एड़ी को कूल्हों तक लाएँ",
+     "हाथ चलाएँ और हल्के से उतरें"
+    ]
+   },
+   "breathing": {
+    "en": "Keep breathing normally",
+    "hi": "सामान्य साँस लेते रहें"
+   },
+   "mistake": {
+    "en": "Landing hard",
+    "hi": "ज़ोर से उतरना"
+   },
+   "seconds": 30
+  },
+  {
+   "id": "treadmill_run",
+   "name": {
+    "en": "Treadmill Run",
+    "hi": "ट्रेडमिल रन"
+   },
+   "group": "cardio",
+   "muscle": {
+    "en": "Legs, heart",
+    "hi": "पैर, दिल"
+   },
+   "map": "calves_glutes_quads",
+   "sets": 1,
+   "reps": {
+    "en": "5-10 min",
+    "hi": "5-10 मिनट"
+   },
+   "restSec": 60,
+   "steps": {
+    "en": [
+     "Clip the safety key and start by walking",
+     "Raise the speed slowly to an easy run",
+     "Slow down to a walk before you stop"
+    ],
+    "hi": [
+     "सेफ़्टी क्लिप लगाएँ और चलने से शुरू करें",
+     "धीरे-धीरे गति बढ़ाकर आराम से दौड़ें",
+     "रुकने से पहले चलने की गति पर आएँ"
+    ]
+   },
+   "breathing": {
+    "en": "Keep breathing normally",
+    "hi": "सामान्य साँस लेते रहें"
+   },
+   "mistake": {
+    "en": "Jumping off while the belt is moving",
+    "hi": "चलती बेल्ट से कूदना"
+   },
+   "seconds": 300
+  },
+  {
+   "id": "child_pose",
+   "name": {
+    "en": "Child's Pose",
+    "hi": "चाइल्ड पोज़ (बालासन)"
+   },
+   "group": "stretch",
+   "muscle": {
+    "en": "Back",
+    "hi": "पीठ"
+   },
+   "map": "back",
+   "sets": 2,
+   "reps": {
+    "en": "30 sec",
+    "hi": "30 सेकंड"
+   },
+   "restSec": 15,
+   "steps": {
+    "en": [
+     "Kneel and sit back on your heels",
+     "Stretch your arms forward on the mat",
+     "Rest your head down and hold"
+    ],
+    "hi": [
+     "घुटनों पर बैठें, कूल्हे एड़ी पर रखें",
+     "हाथ मैट पर आगे फैलाएँ",
+     "सिर नीचे रखकर रुकें"
+    ]
+   },
+   "breathing": {
+    "en": "Breathe slowly and deeply",
+    "hi": "धीरे और गहरी साँस लें"
+   },
+   "mistake": {
+    "en": "Forcing your hips down",
+    "hi": "कूल्हे ज़बरदस्ती नीचे दबाना"
+   },
+   "seconds": 30
+  },
+  {
+   "id": "cobra_stretch",
+   "name": {
+    "en": "Cobra Stretch",
+    "hi": "कोबरा स्ट्रेच (भुजंगासन)"
+   },
+   "group": "stretch",
+   "muscle": {
+    "en": "Stomach, back",
+    "hi": "पेट, पीठ"
+   },
+   "map": "abs",
+   "sets": 2,
+   "reps": {
+    "en": "20 sec",
+    "hi": "20 सेकंड"
+   },
+   "restSec": 15,
+   "steps": {
+    "en": [
+     "Lie on your stomach, hands near your shoulders",
+     "Push up gently and lift your chest",
+     "Keep your hips on the mat and hold"
+    ],
+    "hi": [
+     "पेट के बल लेटें, हाथ कंधों के पास रखें",
+     "धीरे से दबाकर छाती उठाएँ",
+     "कूल्हे मैट पर रखकर रुकें"
+    ]
+   },
+   "breathing": {
+    "en": "Breathe slowly and deeply",
+    "hi": "धीरे और गहरी साँस लें"
+   },
+   "mistake": {
+    "en": "Pushing up so high that your back hurts",
+    "hi": "इतना ऊपर उठना कि पीठ दुखे"
+   },
+   "seconds": 20
+  },
+  {
+   "id": "hamstring_stretch",
+   "name": {
+    "en": "Seated Hamstring Stretch",
+    "hi": "सीटेड हैमस्ट्रिंग स्ट्रेच"
+   },
+   "group": "stretch",
+   "muscle": {
+    "en": "Back of thighs",
+    "hi": "जाँघ का पिछला हिस्सा"
+   },
+   "map": "hams",
+   "sets": 2,
+   "reps": {
+    "en": "30 sec",
+    "hi": "30 सेकंड"
+   },
+   "restSec": 15,
+   "steps": {
+    "en": [
+     "Sit with your legs straight in front",
+     "Reach slowly towards your toes",
+     "Hold when you feel a gentle stretch"
+    ],
+    "hi": [
+     "पैर सामने सीधे करके बैठें",
+     "धीरे-धीरे पंजों की ओर बढ़ें",
+     "हल्का खिंचाव महसूस हो तो रुकें"
+    ]
+   },
+   "breathing": {
+    "en": "Breathe slowly and deeply",
+    "hi": "धीरे और गहरी साँस लें"
+   },
+   "mistake": {
+    "en": "Bouncing to reach further",
+    "hi": "झटके से आगे बढ़ना"
+   },
+   "seconds": 30
+  },
+  {
+   "id": "butterfly_stretch",
+   "name": {
+    "en": "Butterfly Stretch",
+    "hi": "बटरफ्लाई स्ट्रेच (तितली आसन)"
+   },
+   "group": "stretch",
+   "muscle": {
+    "en": "Inner thighs",
+    "hi": "अंदरूनी जाँघ"
+   },
+   "map": "quads",
+   "sets": 2,
+   "reps": {
+    "en": "30 sec",
+    "hi": "30 सेकंड"
+   },
+   "restSec": 15,
+   "steps": {
+    "en": [
+     "Sit tall and join the soles of your feet",
+     "Hold your feet with both hands",
+     "Let your knees drop slowly and hold"
+    ],
+    "hi": [
+     "सीधे बैठें और पैरों के तलवे मिलाएँ",
+     "दोनों हाथों से पैर पकड़ें",
+     "घुटने धीरे-धीरे नीचे आने दें और रुकें"
+    ]
+   },
+   "breathing": {
+    "en": "Breathe slowly and deeply",
+    "hi": "धीरे और गहरी साँस लें"
+   },
+   "mistake": {
+    "en": "Pushing your knees down hard",
+    "hi": "घुटने ज़ोर से दबाना"
+   },
+   "seconds": 30
+  },
+  {
+   "id": "shoulder_stretch",
+   "name": {
+    "en": "Shoulder Stretch",
+    "hi": "शोल्डर स्ट्रेच"
+   },
+   "group": "stretch",
+   "muscle": {
+    "en": "Shoulders",
+    "hi": "कंधे"
+   },
+   "map": "delts",
+   "sets": 2,
+   "reps": {
+    "en": "20 sec each side",
+    "hi": "हर तरफ़ 20 सेकंड"
+   },
+   "restSec": 15,
+   "steps": {
+    "en": [
+     "Bring one arm across your chest",
+     "Press it gently with the other arm",
+     "Hold, then change sides"
+    ],
+    "hi": [
+     "एक हाथ छाती के सामने लाएँ",
+     "दूसरे हाथ से हल्का दबाएँ",
+     "रुकें, फिर तरफ़ बदलें"
+    ]
+   },
+   "breathing": {
+    "en": "Breathe slowly and deeply",
+    "hi": "धीरे और गहरी साँस लें"
+   },
+   "mistake": {
+    "en": "Lifting your shoulder to your ear",
+    "hi": "कंधा कान तक उठाना"
+   },
+   "seconds": 20
+  },
+  {
+   "id": "triceps_stretch",
+   "name": {
+    "en": "Triceps Stretch",
+    "hi": "ट्राइसेप्स स्ट्रेच"
+   },
+   "group": "stretch",
+   "muscle": {
+    "en": "Triceps",
+    "hi": "ट्राइसेप्स"
+   },
+   "map": "triceps",
+   "sets": 2,
+   "reps": {
+    "en": "20 sec each side",
+    "hi": "हर तरफ़ 20 सेकंड"
+   },
+   "restSec": 15,
+   "steps": {
+    "en": [
+     "Lift one arm and bend it behind your head",
+     "Press the elbow gently with the other hand",
+     "Hold, then change sides"
+    ],
+    "hi": [
+     "एक हाथ उठाकर सिर के पीछे मोड़ें",
+     "दूसरे हाथ से कोहनी को हल्का दबाएँ",
+     "रुकें, फिर तरफ़ बदलें"
+    ]
+   },
+   "breathing": {
+    "en": "Breathe slowly and deeply",
+    "hi": "धीरे और गहरी साँस लें"
+   },
+   "mistake": {
+    "en": "Pushing your head forward",
+    "hi": "सिर आगे झुकाना"
+   },
+   "seconds": 20
+  },
+  {
+   "id": "hip_flexor_stretch",
+   "name": {
+    "en": "Hip Flexor Stretch",
+    "hi": "हिप फ्लेक्सर स्ट्रेच"
+   },
+   "group": "stretch",
+   "muscle": {
+    "en": "Front of hips",
+    "hi": "कूल्हे का अगला हिस्सा"
+   },
+   "map": "quads",
+   "sets": 2,
+   "reps": {
+    "en": "30 sec each side",
+    "hi": "हर तरफ़ 30 सेकंड"
+   },
+   "restSec": 15,
+   "steps": {
+    "en": [
+     "Kneel on one knee, other foot in front",
+     "Keep your back tall and move your hips forward",
+     "Hold, then change sides"
+    ],
+    "hi": [
+     "एक घुटने पर बैठें, दूसरा पैर आगे रखें",
+     "पीठ सीधी रखकर कूल्हे आगे ले जाएँ",
+     "रुकें, फिर तरफ़ बदलें"
+    ]
+   },
+   "breathing": {
+    "en": "Breathe slowly and deeply",
+    "hi": "धीरे और गहरी साँस लें"
+   },
+   "mistake": {
+    "en": "Leaning your chest forward",
+    "hi": "छाती आगे झुकाना"
+   },
+   "seconds": 30
+  },
+  {
+   "id": "calf_stretch",
+   "name": {
+    "en": "Wall Calf Stretch",
+    "hi": "वॉल काफ स्ट्रेच"
+   },
+   "group": "stretch",
+   "muscle": {
+    "en": "Calves",
+    "hi": "पिंडली"
+   },
+   "map": "calves",
+   "sets": 2,
+   "reps": {
+    "en": "30 sec each side",
+    "hi": "हर तरफ़ 30 सेकंड"
+   },
+   "restSec": 15,
+   "steps": {
+    "en": [
+     "Put both hands on a wall, one foot back",
+     "Keep the back heel down and lean forward",
+     "Hold, then change sides"
+    ],
+    "hi": [
+     "दोनों हाथ दीवार पर, एक पैर पीछे रखें",
+     "पीछे वाली एड़ी नीचे रखकर आगे झुकें",
+     "रुकें, फिर तरफ़ बदलें"
+    ]
+   },
+   "breathing": {
+    "en": "Breathe slowly and deeply",
+    "hi": "धीरे और गहरी साँस लें"
+   },
+   "mistake": {
+    "en": "Lifting the back heel",
+    "hi": "पीछे वाली एड़ी उठाना"
+   },
+   "seconds": 30
+  },
+  {
+   "id": "knee_hug",
+   "name": {
+    "en": "Knees to Chest",
+    "hi": "नीज़ टू चेस्ट"
+   },
+   "group": "stretch",
+   "muscle": {
+    "en": "Lower back, glutes",
+    "hi": "निचली पीठ, कूल्हे"
+   },
+   "map": "back_glutes",
+   "sets": 2,
+   "reps": {
+    "en": "30 sec",
+    "hi": "30 सेकंड"
+   },
+   "restSec": 15,
+   "steps": {
+    "en": [
+     "Lie on your back and bend your knees",
+     "Pull both knees gently to your chest",
+     "Hold and relax your back"
+    ],
+    "hi": [
+     "पीठ के बल लेटें और घुटने मोड़ें",
+     "दोनों घुटने हल्के से छाती की ओर खींचें",
+     "रुकें और पीठ ढीली छोड़ें"
+    ]
+   },
+   "breathing": {
+    "en": "Breathe slowly and deeply",
+    "hi": "धीरे और गहरी साँस लें"
+   },
+   "mistake": {
+    "en": "Lifting your head and neck",
+    "hi": "सिर और गर्दन उठाना"
+   },
+   "seconds": 30
+  },
+  {
+   "id": "side_bend_stretch",
+   "name": {
+    "en": "Side Bend Stretch",
+    "hi": "साइड बेंड स्ट्रेच"
+   },
+   "group": "stretch",
+   "muscle": {
+    "en": "Side of stomach",
+    "hi": "पेट का साइड हिस्सा"
+   },
+   "map": "abs",
+   "sets": 2,
+   "reps": {
+    "en": "20 sec each side",
+    "hi": "हर तरफ़ 20 सेकंड"
+   },
+   "restSec": 15,
+   "steps": {
+    "en": [
+     "Stand tall and lift one arm",
+     "Bend slowly to the other side",
+     "Hold, then change sides"
+    ],
+    "hi": [
+     "सीधे खड़े हों और एक हाथ उठाएँ",
+     "धीरे-धीरे दूसरी तरफ़ झुकें",
+     "रुकें, फिर तरफ़ बदलें"
+    ]
+   },
+   "breathing": {
+    "en": "Breathe slowly and deeply",
+    "hi": "धीरे और गहरी साँस लें"
+   },
+   "mistake": {
+    "en": "Leaning forward",
+    "hi": "आगे की ओर झुकना"
+   },
+   "seconds": 20
+  }
+ ],
+ "days": [
+  {
+   "day": {
+    "en": "Monday",
+    "hi": "सोमवार"
+   },
+   "title": {
+    "en": "Chest and triceps",
+    "hi": "छाती और ट्राइसेप्स"
+   },
+   "note": null,
+   "items": [
+    {
+     "exerciseId": "chest_press_machine"
+    },
+    {
+     "exerciseId": "incline_dumbbell_press"
+    },
+    {
+     "exerciseId": "pec_deck_fly"
+    },
+    {
+     "exerciseId": "knee_push_up"
+    },
+    {
+     "exerciseId": "triceps_pushdown"
+    }
+   ]
+  },
+  {
+   "day": {
+    "en": "Tuesday",
+    "hi": "मंगलवार"
+   },
+   "title": {
+    "en": "Back and biceps",
+    "hi": "पीठ और बाइसेप्स"
+   },
+   "note": null,
+   "items": [
+    {
+     "exerciseId": "lat_pulldown"
+    },
+    {
+     "exerciseId": "seated_cable_row"
+    },
+    {
+     "exerciseId": "one_arm_row"
+    },
+    {
+     "exerciseId": "dumbbell_curl"
+    },
+    {
+     "exerciseId": "hammer_curl"
+    }
+   ]
+  },
+  {
+   "day": {
+    "en": "Wednesday",
+    "hi": "बुधवार"
+   },
+   "title": {
+    "en": "Legs",
+    "hi": "पैर"
+   },
+   "note": null,
+   "items": [
+    {
+     "exerciseId": "leg_press"
+    },
+    {
+     "exerciseId": "goblet_squat"
+    },
+    {
+     "exerciseId": "leg_extension"
+    },
+    {
+     "exerciseId": "lying_leg_curl"
+    },
+    {
+     "exerciseId": "standing_calf_raise"
+    }
+   ]
+  },
+  {
+   "day": {
+    "en": "Thursday",
+    "hi": "गुरुवार"
+   },
+   "title": {
+    "en": "Shoulders and core",
+    "hi": "कंधे और कोर"
+   },
+   "note": null,
+   "items": [
+    {
+     "exerciseId": "shoulder_press"
+    },
+    {
+     "exerciseId": "lateral_raise"
+    },
+    {
+     "exerciseId": "face_pull"
+    },
+    {
+     "exerciseId": "plank"
+    },
+    {
+     "exerciseId": "dead_bug"
+    }
+   ]
+  },
+  {
+   "day": {
+    "en": "Friday",
+    "hi": "शुक्रवार"
+   },
+   "title": {
+    "en": "Full body, light",
+    "hi": "पूरा शरीर, हल्का"
+   },
+   "note": {
+    "en": "Use a little less weight than Monday to Wednesday.",
+    "hi": "सोमवार से बुधवार वाले वज़न से थोड़ा कम वज़न लें।"
+   },
+   "items": [
+    {
+     "exerciseId": "goblet_squat",
+     "sets": 2,
+     "reps": {
+      "en": "12",
+      "hi": "12"
+     }
+    },
+    {
+     "exerciseId": "chest_press_machine",
+     "sets": 2,
+     "reps": {
+      "en": "12",
+      "hi": "12"
+     }
+    },
+    {
+     "exerciseId": "lat_pulldown",
+     "sets": 2,
+     "reps": {
+      "en": "12",
+      "hi": "12"
+     }
+    },
+    {
+     "exerciseId": "romanian_deadlift"
+    },
+    {
+     "exerciseId": "glute_bridge"
+    }
+   ]
+  },
+  {
+   "day": {
+    "en": "Saturday",
+    "hi": "शनिवार"
+   },
+   "title": {
+    "en": "Cardio and stretching",
+    "hi": "कार्डियो और स्ट्रेचिंग"
+   },
+   "note": null,
+   "items": [
+    {
+     "exerciseId": "treadmill_walk"
+    },
+    {
+     "exerciseId": "stationary_cycle"
+    },
+    {
+     "exerciseId": "bird_dog"
+    },
+    {
+     "exerciseId": "cat_cow"
+    },
+    {
+     "exerciseId": "quad_stretch"
+    }
+   ]
+  },
+  {
+   "day": {
+    "en": "Sunday",
+    "hi": "रविवार"
+   },
+   "title": {
+    "en": "Rest day",
+    "hi": "आराम का दिन"
+   },
+   "note": {
+    "en": "Take an easy walk, drink water and sleep 7 hours or more.",
+    "hi": "हल्की वॉक करें, पानी पिएँ और 7 घंटे या ज़्यादा सोएँ।"
+   },
+   "items": []
+  }
+ ],
+ "topics": [
+  {
+   "id": "words",
+   "name": {
+    "en": "Gym words",
+    "hi": "जिम के शब्द"
+   },
+   "summary": {
+    "en": "Rep, set, rest, form",
+    "hi": "रेप, सेट, रेस्ट, फॉर्म"
+   },
+   "rows": [
+    {
+     "title": {
+      "en": "Rep",
+      "hi": "रेप"
+     },
+     "body": {
+      "en": "Doing the exercise once",
+      "hi": "एक्सरसाइज़ एक बार पूरी करना"
+     }
+    },
+    {
+     "title": {
+      "en": "Set",
+      "hi": "सेट"
+     },
+     "body": {
+      "en": "A group of reps without stopping",
+      "hi": "लगातार किए गए रेप का ग्रुप"
+     }
+    },
+    {
+     "title": {
+      "en": "3 × 10",
+      "hi": "3 × 10"
+     },
+     "body": {
+      "en": "10 reps, 3 times, with rest between",
+      "hi": "10 रेप, 3 बार, बीच में आराम"
+     }
+    },
+    {
+     "title": {
+      "en": "Rest",
+      "hi": "रेस्ट"
+     },
+     "body": {
+      "en": "The break between two sets",
+      "hi": "दो सेट के बीच का आराम"
+     }
+    },
+    {
+     "title": {
+      "en": "Form",
+      "hi": "फॉर्म"
+     },
+     "body": {
+      "en": "The correct way to do the exercise",
+      "hi": "एक्सरसाइज़ करने का सही तरीका"
+     }
+    },
+    {
+     "title": {
+      "en": "Warm-up",
+      "hi": "वॉर्म-अप"
+     },
+     "body": {
+      "en": "Getting your body ready to train",
+      "hi": "शरीर को गर्म करना"
+     }
+    }
+   ]
+  },
+  {
+   "id": "first",
+   "name": {
+    "en": "Your first day",
+    "hi": "पहला दिन"
+   },
+   "summary": {
+    "en": "What to bring, what to do",
+    "hi": "क्या ले जाएँ, क्या करें"
+   },
+   "rows": [
+    {
+     "title": {
+      "en": "Bring",
+      "hi": "साथ ले जाएँ"
+     },
+     "body": {
+      "en": "Towel, water bottle, clean sports shoes and comfortable clothes",
+      "hi": "तौलिया, पानी की बोतल, साफ़ स्पोर्ट्स शूज़ और आरामदायक कपड़े"
+     }
+    },
+    {
+     "title": {
+      "en": "Ask the trainer",
+      "hi": "ट्रेनर से पूछें"
+     },
+     "body": {
+      "en": "Say you are new and learn to set the machine seat",
+      "hi": "बताएँ कि आप नए हैं और मशीन की सीट सेट करना सीखें"
+     }
+    },
+    {
+     "title": {
+      "en": "Go light",
+      "hi": "हल्का वज़न लें"
+     },
+     "body": {
+      "en": "Today is only for learning the movement",
+      "hi": "आज सिर्फ़ तरीका सीखना है"
+     }
+    },
+    {
+     "title": {
+      "en": "Choose the right weight",
+      "hi": "सही वज़न चुनें"
+     },
+     "body": {
+      "en": "At the end of a set you should feel you could do 2 or 3 more reps",
+      "hi": "सेट के आखिर में लगे कि 2-3 रेप और हो सकते थे"
+     }
+    },
+    {
+     "title": {
+      "en": "When to add weight",
+      "hi": "वज़न कब बढ़ाएँ"
+     },
+     "body": {
+      "en": "When every set reaches the top rep number easily, go up by the smallest weight",
+      "hi": "जब सारे सेट में ऊपर वाले रेप आराम से हों, तो सबसे छोटा वज़न बढ़ाएँ"
+     }
+    }
+   ]
+  },
+  {
+   "id": "machines",
+   "name": {
+    "en": "Know the machines",
+    "hi": "मशीनों की पहचान"
+   },
+   "summary": {
+    "en": "Which machine does what",
+    "hi": "कौन सी मशीन किस काम की"
+   },
+   "rows": [
+    {
+     "title": {
+      "en": "Chest Press",
+      "hi": "चेस्ट प्रेस"
+     },
+     "body": {
+      "en": "Chest and triceps. Set the handles at chest height.",
+      "hi": "छाती और ट्राइसेप्स। हैंडल छाती की ऊँचाई पर रखें।"
+     },
+     "exerciseId": "chest_press_machine"
+    },
+    {
+     "title": {
+      "en": "Pec Deck",
+      "hi": "पेक डेक"
+     },
+     "body": {
+      "en": "Chest. Set the handles just below shoulder height.",
+      "hi": "छाती। हैंडल कंधे से थोड़ा नीचे रखें।"
+     },
+     "exerciseId": "pec_deck_fly"
+    },
+    {
+     "title": {
+      "en": "Lat Pulldown",
+      "hi": "लैट पुलडाउन"
+     },
+     "body": {
+      "en": "Back. Fit the pad snugly on your thighs.",
+      "hi": "पीठ। पैड जाँघ पर ठीक से फिट करें।"
+     },
+     "exerciseId": "lat_pulldown"
+    },
+    {
+     "title": {
+      "en": "Cable Machine",
+      "hi": "केबल मशीन"
+     },
+     "body": {
+      "en": "Triceps, back and shoulders. Set the pulley height, then the weight pin.",
+      "hi": "ट्राइसेप्स, पीठ और कंधे। पुली की ऊँचाई, फिर वेट पिन लगाएँ।"
+     },
+     "exerciseId": "triceps_pushdown"
+    },
+    {
+     "title": {
+      "en": "Leg Press",
+      "hi": "लेग प्रेस"
+     },
+     "body": {
+      "en": "Legs. Set the seat and check the safety lock.",
+      "hi": "पैर। सीट सेट करें और सेफ़्टी लॉक देखें।"
+     },
+     "exerciseId": "leg_press"
+    },
+    {
+     "title": {
+      "en": "Leg Extension and Curl",
+      "hi": "लेग एक्सटेंशन और कर्ल"
+     },
+     "body": {
+      "en": "Legs. Line up the machine pivot with your knee.",
+      "hi": "पैर। मशीन का पिवट घुटने के सामने रखें।"
+     },
+     "exerciseId": "leg_extension"
+    },
+    {
+     "title": {
+      "en": "Treadmill",
+      "hi": "ट्रेडमिल"
+     },
+     "body": {
+      "en": "Cardio. Clip the safety key to your clothes.",
+      "hi": "कार्डियो। सेफ़्टी क्लिप कपड़ों पर लगाएँ।"
+     },
+     "exerciseId": "treadmill_walk"
+    }
+   ]
+  },
+  {
+   "id": "safety",
+   "name": {
+    "en": "Safety",
+    "hi": "सुरक्षा"
+   },
+   "summary": {
+    "en": "When to stop",
+    "hi": "कब रुकना है"
+   },
+   "rows": [
+    {
+     "title": {
+      "en": "Ask a doctor first",
+      "hi": "पहले डॉक्टर से पूछें"
+     },
+     "body": {
+      "en": "If you have heart disease, blood pressure problems, diabetes, an old injury, recent surgery or a pregnancy",
+      "hi": "दिल की बीमारी, बीपी, डायबिटीज़, पुरानी चोट, हाल की सर्जरी या प्रेगनेंसी हो तो"
+     }
+    },
+    {
+     "title": {
+      "en": "Stop right away and get help",
+      "hi": "तुरंत रुकें और मदद लें"
+     },
+     "body": {
+      "en": "Chest pain, dizziness, fainting or serious trouble breathing",
+      "hi": "छाती में दर्द, चक्कर, बेहोशी या साँस लेने में बहुत तकलीफ़"
+     }
+    },
+    {
+     "title": {
+      "en": "Sharp pain",
+      "hi": "तेज़ दर्द"
+     },
+     "body": {
+      "en": "Stop the exercise. Mild muscle soreness for 1 to 3 days is normal.",
+      "hi": "एक्सरसाइज़ बंद करें। 1-3 दिन हल्का मांसपेशी दर्द आम है।"
+     }
+    },
+    {
+     "title": {
+      "en": "Free weights",
+      "hi": "फ्री वेट"
+     },
+     "body": {
+      "en": "If you are new, keep a trainer or partner nearby",
+      "hi": "नए हैं तो ट्रेनर या साथी को पास रखें"
+     }
+    }
+   ]
+  },
+  {
+   "id": "food",
+   "name": {
+    "en": "Food, water and sleep",
+    "hi": "खाना, पानी और नींद"
+   },
+   "summary": {
+    "en": "Simple habits",
+    "hi": "आसान आदतें"
+   },
+   "rows": [
+    {
+     "title": {
+      "en": "Before the gym",
+      "hi": "जिम से पहले"
+     },
+     "body": {
+      "en": "A light snack such as a banana or roti, 1 to 2 hours before",
+      "hi": "1-2 घंटे पहले हल्का खाना, जैसे केला या रोटी"
+     }
+    },
+    {
+     "title": {
+      "en": "Water",
+      "hi": "पानी"
+     },
+     "body": {
+      "en": "Drink through the day, with small sips during your workout",
+      "hi": "दिन भर पानी पिएँ, वर्कआउट के बीच छोटे घूँट लें"
+     }
+    },
+    {
+     "title": {
+      "en": "Protein in every meal",
+      "hi": "हर खाने में प्रोटीन"
+     },
+     "body": {
+      "en": "Dal, paneer, curd, soya, eggs or chicken",
+      "hi": "दाल, पनीर, दही, सोया, अंडा या चिकन"
+     }
+    },
+    {
+     "title": {
+      "en": "Sleep",
+      "hi": "नींद"
+     },
+     "body": {
+      "en": "7 hours or more",
+      "hi": "7 घंटे या उससे ज़्यादा"
+     }
+    }
+   ]
+  },
+  {
+   "id": "manners",
+   "name": {
+    "en": "Gym manners",
+    "hi": "जिम के नियम"
+   },
+   "summary": {
+    "en": "Be good to everyone",
+    "hi": "सबके साथ सही व्यवहार"
+   },
+   "rows": [
+    {
+     "title": {
+      "en": "Put weights back",
+      "hi": "वज़न वापस रखें"
+     },
+     "body": {
+      "en": "Return them to the right place",
+      "hi": "उन्हें सही जगह पर रखें"
+     }
+    },
+    {
+     "title": {
+      "en": "Wipe the machine",
+      "hi": "मशीन साफ़ करें"
+     },
+     "body": {
+      "en": "Use your towel after you finish",
+      "hi": "इस्तेमाल के बाद तौलिए से पोंछें"
+     }
+    },
+    {
+     "title": {
+      "en": "Do not sit and scroll",
+      "hi": "फ़ोन न चलाएँ"
+     },
+     "body": {
+      "en": "Let others use the machine while you rest",
+      "hi": "आराम करते समय मशीन दूसरों को इस्तेमाल करने दें"
+     }
+    }
+   ]
+  }
+ ]
+}
